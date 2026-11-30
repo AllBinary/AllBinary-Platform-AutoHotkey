@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMAutoHotkey</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMAutoHotkey</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryAutoHotkeyM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryAutoHotkeyM</module>
+        <!--
+        <module>../../../../working_thirdpartyautohotkey/security/BouncyCastleDESJavaLibraryAutoHotkeyM</module>
+        <module>../../../../working_thirdpartyautohotkey/communication/XmlRpc/XmlRpcJavaLibraryAutoHotkeyM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryAutoHotkeyM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryAutoHotkeyM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryAutoHotkeyM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryAutoHotkeyM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryAutoHotkeyM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryAutoHotkeyM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryAutoHotkeyM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryAutoHotkeyM</module>
+
+        <module>../../DebugJavaLibraryAutoHotkeyM</module>             
+        <module>../../ResourceLibraryAutoHotkeyM</module>
+        <module>../../ResourceJ2MEJavaLibraryAutoHotkeyM</module>
+        <!--<module>../../AndroidResourceLibraryAutoHotkeyM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryAutoHotkeyM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryAutoHotkeyM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryAutoHotkeyM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryAutoHotkeyM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryAutoHotkeyM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryAutoHotkeyM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryAutoHotkeyM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryAutoHotkeyM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryAutoHotkeyM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryAutoHotkeyM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryAutoHotkeyM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryAutoHotkeyM</module>
+
+        <module>../../games/GameInputLibraryAutoHotkeyM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryAutoHotkeyM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryAutoHotkeyM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryAutoHotkeyM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryAutoHotkeyM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryAutoHotkeyM</module>   
+        <module>../../games/GameConfigurationJavaLibraryAutoHotkeyM</module>
+
+        <module>../../games/GameIntermissionLibraryAutoHotkeyM</module>
+
+        <module>../../GroupLibraryAutoHotkeyM</module>
+
+        <module>../../input/NoSensorJavaLibraryAutoHotkeyM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryAutoHotkeyM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryAutoHotkeyM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryAutoHotkeyM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryAutoHotkeyM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryAutoHotkeyM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryAutoHotkeyM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryAutoHotkeyM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryAutoHotkeyM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryAutoHotkeyM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryAutoHotkeyM</module>
+        <module>../../input/MotionGestureJavaLibraryAutoHotkeyM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryAutoHotkeyM</module>
+
+        <module>../../games/GameInputPersistanceLibraryAutoHotkeyM</module>
+        <module>../../games/GameInputNoPersistanceLibraryAutoHotkeyM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryAutoHotkeyM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryAutoHotkeyM</module>
+        <module>../../input/NoGyroSensorJavaLibraryAutoHotkeyM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryAutoHotkeyM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryAutoHotkeyM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryAutoHotkeyM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryAutoHotkeyM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryAutoHotkeyM</module>
+        <module>../../media/sound/SoundJ2MELibraryAutoHotkeyM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryAutoHotkeyM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryAutoHotkeyM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryAutoHotkeyM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryAutoHotkeyM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryAutoHotkeyM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryAutoHotkeyM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryAutoHotkeyM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryAutoHotkeyM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryAutoHotkeyM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryAutoHotkeyM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryAutoHotkeyM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryAutoHotkeyM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryAutoHotkeyM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryAutoHotkeyM</module>
+        <module>../../games/GameResourceJavaLibraryAutoHotkeyM</module>
+        <module>../../games/GameSoundsJavaLibraryAutoHotkeyM</module>
+
+        <module>../../input/TouchInputLibraryAutoHotkeyP</module>
+
+        <module>../../media/MediaDataAutoHotkeyM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryAutoHotkeyM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryAutoHotkeyM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryAutoHotkeyM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryAutoHotkeyM</module>
+
+        <module>../../FullScreenNoneJavaLibraryAutoHotkeyM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryAutoHotkeyM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryAutoHotkeyM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryAutoHotkeyM</module>
+
+        <module>../../lib/TrigJ2MELibraryAutoHotkeyM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryAutoHotkeyM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryAutoHotkeyM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryAutoHotkeyM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryAutoHotkeyM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryAutoHotkeyM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryAutoHotkeyM</module>
+
+        <module>../GameNotificationJavaLibraryAutoHotkeyM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryAutoHotkeyM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryAutoHotkeyM</module>
+        <module>../SWTJavaLibraryAutoHotkeyM</module>
+        <module>../GameJ2MELibraryAutoHotkeyM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOAutoHotkeyM</module>
+        -->
+    
+    </modules>
+
+</project>
+

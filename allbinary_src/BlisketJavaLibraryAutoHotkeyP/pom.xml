@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPAutoHotkey</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPAutoHotkey</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryAutoHotkeyP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryAutoHotkeyM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryAutoHotkeyM</module>        
+
+        <module>../data/DataTableInterfacesAutoHotkeyM</module>
+        
+        <module>../QueueJavaLibraryAutoHotkeyM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryAutoHotkeyM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryAutoHotkeyM</module>
+
+        <module>../JavaUtilLibraryAutoHotkeyM</module>
+        <module>../NullInitInfoJavaLibraryAutoHotkeyM</module>        
+        <module>../InitInfoJavaLibraryAutoHotkeyM</module>
+        <module>../PreLoaderHttpJavaLibraryAutoHotkeyM</module>
+        
+        <module>../TagsBaseJavaLibraryAutoHotkeyM</module>
+        <module>../CustomLoaderJavaLibraryAutoHotkeyM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryAutoHotkeyM</module>
+        <module>../logic/data/file/FileJavaLibraryAutoHotkeyM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryAutoHotkeyM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryAutoHotkeyM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryAutoHotkeyM</module>
+
+        <module>../VisualStyleJavaLibraryAutoHotkeyM</module>
+
+        <module>../ConfigurationJavaLibraryAutoHotkeyM</module>
+
+        <module>../VisualTransformBaseJavaLibraryAutoHotkeyM</module>
+
+        <module>../CategoryBaseJavaLibraryAutoHotkeyM</module>
+        <module>../CategoryJavaLibraryAutoHotkeyM</module>
+
+        <module>../UserJavaLibraryAutoHotkeyM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryAutoHotkeyM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryAutoHotkeyM</module>
+        <module>../PaymentGatewayJavaLibraryAutoHotkeyM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryAutoHotkeyM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryAutoHotkeyM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryAutoHotkeyM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryAutoHotkeyM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryAutoHotkeyM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryAutoHotkeyM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryAutoHotkeyM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryAutoHotkeyM</module>
+        <module>../data/EntityVisualTransformJavaLibraryAutoHotkeyM</module>
+        <module>../data/EntityUserJavaLibraryAutoHotkeyM</module>
+        <module>../data/EntityWorkflowJavaLibraryAutoHotkeyM</module>
+
+        <module>../SMTPConfigurationJavaLibraryAutoHotkeyM</module>
+        <module>../SMTPBaseJavaLibraryAutoHotkeyM</module>
+
+        <module>../VisualTransformJavaLibraryAutoHotkeyM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryAutoHotkeyM</module>
+        <module>../GatewayJavaLibraryAutoHotkeyM</module>
+        
+        <module>../WorkflowBaseJavaLibraryAutoHotkeyM</module>
+        <module>../WorkflowJavaLibraryAutoHotkeyM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryAutoHotkeyM</module>
+        <module>../BlisketPreVOJavaLibraryAutoHotkeyM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryAutoHotkeyM</module>
+
+        <module>../UserCommerceJavaLibraryAutoHotkeyM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryAutoHotkeyM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryAutoHotkeyM</module>
+        <module>../BlisketBaseJavaLibraryAutoHotkeyM</module>
+
+        <module>../logging/LoggingGAEAllAutoHotkeyM</module>
+        <module>../BlisketJavaLibraryAutoHotkeyM</module>
+        
+    </modules>
+
+</project>
+

@@ -1,0 +1,24 @@
+; Generated Code Do Not Modify
+; package org.allbinary.android.input.motion
+
+class GameInputMotionInfoFactory extends JObject {
+
+    initFields_GameInputMotionInfoFactory() {
+    }
+
+    jinit_GameInputMotionInfoFactory_0() {
+        this.jinit_JObject_0()
+        this.initFields_GameInputMotionInfoFactory()
+        return this
+    }
+    static getInstance_0() {
+        l_SDK_VERSION := AndroidInfoFactory.getInstance_0().getVersion_0()
+        if ((l_SDK_VERSION <= 4)) {
+            return GameInputMotionInfoAPI1.getInstance_0()
+        } else {
+            return GameInputMotionInfoAPI5.getInstance_0()
+        }
+    }
+}
+
+

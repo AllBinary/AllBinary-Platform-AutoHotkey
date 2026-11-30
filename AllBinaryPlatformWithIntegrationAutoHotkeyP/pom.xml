@@ -1,0 +1,73 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPlatformWithIntegrationPOMAutoHotkey</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPlatformWithIntegrationPOMAutoHotkey</name>
+    <url>http://www.allbinary.com/</url>
+    
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../AllBinary-Platform-Integration</module>
+        
+<!--        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEBasePlatformJavaLibraryAutoHotkeyM</module>-->
+        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEPlatformJavaLibraryAutoHotkeyM</module>
+        
+        <module>../j2me/FullScreenJavaLibraryAutoHotkeyM</module>
+
+        <module>../j2me/SWTToJ2MELibraryAutoHotkeyM</module>
+        
+        <module>../j2me/media/graphics/ImageCacheOpenGLESJavaLibraryAutoHotkeyM</module>
+        <module>../graphics/opengl/Min3dForNullJavaLibraryAutoHotkeyM</module>
+        <module>../graphics/opengl/OpenGLESFileConfigurationJavaLibraryAutoHotkeyM</module>
+        <module>../graphics/opengl/OpenGLESJavaLibraryAutoHotkeyM</module>
+        <module>../j2me/media/graphics/animation/vector/SVGToAllBinaryJavaLibraryAutoHotkeyM</module>
+        <module>../j2me/media/graphics/animation/image/ImageSwtJ2SEJavaLibraryAutoHotkeyM</module>
+
+        <module>../j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryAutoHotkeyM</module>        
+        <module>../j2me/media/graphics/geography/map/GeographicMapLibraryAutoHotkeyM</module>
+        <module>../j2me/media/graphics/geography/GeographicPathFindingLibraryAutoHotkeyM</module>
+        <module>../j2me/media/graphics/geography/map/RaceTrackGeographicMapLibraryAutoHotkeyM</module>
+        <module>../j2me/media/graphics/geography/map/BasicTopViewGeographicMapJavaLibraryAutoHotkeyM</module>
+        <module>../j2me/games/arcade/platformer/TopViewGameBehaviorJavaLibraryAutoHotkeyM</module>
+
+        <module>../j2me/games/GameJ2MEOptionalLibraryPOAutoHotkeyM</module>
+
+        <module>../j2me/media/graphics/geography/map/GraphAutoHotkeyP</module>
+        <module>../j2me/games/strategy/rts/RTSGameJavaLibraryAutoHotkeyP</module>
+        
+        <!--<module>../j2me/android/AllBinaryPlatformAndroidLibraryPOAutoHotkeyM</module>-->
+
+    </modules>
+
+    <dependencies>
+        
+    </dependencies>
+
+</project>
+

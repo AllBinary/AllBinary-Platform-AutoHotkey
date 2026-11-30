@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPAutoHotkey</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPAutoHotkey</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryAutoHotkeyM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryAutoHotkeyM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryAutoHotkeyM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryAutoHotkeyM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryAutoHotkeyM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryAutoHotkeyM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryAutoHotkeyM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryAutoHotkeyM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryAutoHotkeyM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryAutoHotkeyM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryAutoHotkeyM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryAutoHotkeyM</module>-->
+        <module>../j2me/PCResourceLibraryAutoHotkeyM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryAutoHotkeyM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryAutoHotkeyM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryAutoHotkeyM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryAutoHotkeyM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryAutoHotkeyM</module>
+        -->
+    </modules>
+
+</project>
+

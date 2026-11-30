@@ -1,0 +1,90 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>AdvancedCombatGameJavaLibraryPOMAutoHotkey</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>AdvancedCombatGameJavaLibraryPOMAutoHotkey</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <!-- Should be in OtherGraphicsMediaLibrary but android dependencies ar not available then 
+        <module>../workingautohotkey/media/graphics/animation/image/ImageAndroidJavaLibraryAutoHotkeyM</module>
+        -->
+        <!--
+        <module>../workingautohotkey/media/graphics/animation/image/ImageHTMLJavaLibraryAutoHotkeyM</module>
+        <module>../workingautohotkey/media/graphics/animation/image/ImageHTMLJavaLibraryM_1_1</module>
+        -->
+
+        <!--
+        HTML logging should be in the AllBinaryPOM, but they depend on playn
+        which depends on midp that depends on some of the AllBinary Platform
+        <module>../workingautohotkey/allbinary_src/LogPlayNJavaLibraryAutoHotkeyM</module>
+        <module>../workingautohotkey/logging/LoggingHTMLAllAutoHotkeyM</module>
+        <module>../workingautohotkey/logging/LoggingHTMLExceptionAutoHotkeyM</module>
+        -->
+
+        <!--
+        <module>../../../graphics/opengl/OpenGLESJavaLibraryAutoHotkeyM</module>
+        -->
+        <!--<module>../../../graphics/opengl/OpenGLJOGLJavaLibraryAutoHotkeyM</module>-->
+        <module>../../../graphics/opengl/OpenGLESBaseJavaLibraryAutoHotkeyM</module>
+
+        <!-- Not used in Platform Libraries -->
+        <module>../licensing/LicensingJavaLibraryAutoHotkeyP</module>
+        <module>../../../allbinary_src/allbinary_src_generic_event_srcAutoHotkeyM</module>
+        <!--
+        -->
+
+        <!--<module>../../android/AllBinaryAndroidLibraryAutoHotkeyP</module>-->
+        <!-- Not used in Platform Libraries -->
+        <!--
+        <module>../../ProgressAndroidJavaLibraryAutoHotkeyM</module>
+        <module>../../media/graphics/animation/image/AllBinaryAndroidImageRotationJavaLibraryAutoHotkeyM</module>
+        -->
+
+        <module>../CommonPickupJavaLibraryAutoHotkeyM</module>
+        <module>../../../physics/FrictionJavaLibraryAutoHotkeyM</module>
+
+        <module>../Resources/images/GameImageLowResourcesJavaLibraryAutoHotkeyM</module>
+        <module>../Resources/images/GameImageMediumResourcesJavaLibraryAutoHotkeyM</module>
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

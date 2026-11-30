@@ -1,0 +1,72 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>AllBinaryOnAllPlatformsJavaLibraryPOMAutoHotkey</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>AllBinaryOnAllPlatformsJavaLibraryPOMAutoHotkey</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        <module>../j2me/HTMLForJ2MEJavaLibraryAutoHotkeyM</module>
+        -->
+        
+        <module>../../../games/PreGameJ2MEJavaLibraryAutoHotkeyP</module>
+        <module>../../GameJ2MELibraryAutoHotkeyP</module>
+        <module>../../CombatGameJavaLibraryPOAutoHotkeyM</module>
+        <module>../../AdvancedCombatGameJavaLibraryAutoHotkeyP</module>
+        
+        <module>../j2me/AllBinaryOnJ2MEBasePlatformJavaLibraryAutoHotkeyM</module>
+        
+        <module>../j2me/AllBinaryOnJ2MEPlatformJavaLibraryAutoHotkeyM</module>
+        
+        <module>../j2se/AllBinaryOnJ2SEBasePlatformJavaLibraryAutoHotkeyM</module>
+        
+        <!--
+        <module>../j2se/AllBinaryOnJ2SEPlatformJavaLibraryAutoHotkeyM</module>
+        
+        <module>../html/AllBinaryOnHTMLBasePlatformJavaLibraryAutoHotkeyM</module>
+        <module>../html/AllBinaryOnHTMLPlatformJavaLibraryAutoHotkeyM</module>
+
+        <module>../android/AllBinaryOnAndroidBasePlatformJavaLibraryAutoHotkeyM</module>
+        <module>../android/AllBinaryOnAndroidBasePlatformDependenciesJavaLibraryAutoHotkeyM</module>
+        <module>../android/AllBinaryOnAndroidPlatformJavaLibraryAutoHotkeyM</module>
+        <module>../android/AllBinaryOnAndroidPlatformDependenciesJavaLibraryAutoHotkeyM</module>
+        
+        -->
+        
+        <module>../AllBinaryOptionalBasePlatformJavaLibraryAutoHotkeyM</module>
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+
