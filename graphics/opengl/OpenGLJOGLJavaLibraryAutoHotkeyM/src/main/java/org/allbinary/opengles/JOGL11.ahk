@@ -156,7 +156,7 @@ class JOGL11 extends JOGL10 {
         this.f_gl11.glVertexPointer_4(l_size, l_type, l_stride, l_offset)
     }
     glColorPointer_4_int_int_int_Buffer(a1, a2, a3, a4) {
-        return super.glColorPointer_4(a1, a2, a3, a4)
+        return JR.superCall(JOGL10, this, "glColorPointer_4", "glColorPointer_4", a1, a2, a3, a4)
     }
     glColorPointer_4(a1, a2, a3, a4) {
         if (JR.isInt(a1) && JR.isInt(a2) && JR.isInt(a3) && JR.isInt(a4))
@@ -166,7 +166,7 @@ class JOGL11 extends JOGL10 {
         return this.glColorPointer_4_int_int_int_int(a1, a2, a3, a4)
     }
     glDrawElements_4_int_int_int_Buffer(a1, a2, a3, a4) {
-        return super.glDrawElements_4(a1, a2, a3, a4)
+        return JR.superCall(JOGL10, this, "glDrawElements_4", "glDrawElements_4", a1, a2, a3, a4)
     }
     glDrawElements_4(a1, a2, a3, a4) {
         if (JR.isInt(a1) && JR.isInt(a2) && JR.isInt(a3) && JR.isInt(a4))
@@ -176,7 +176,7 @@ class JOGL11 extends JOGL10 {
         return this.glDrawElements_4_int_int_int_int(a1, a2, a3, a4)
     }
     glNormalPointer_3_int_int_Buffer(a1, a2, a3) {
-        return super.glNormalPointer_3(a1, a2, a3)
+        return JR.superCall(JOGL10, this, "glNormalPointer_3", "glNormalPointer_3", a1, a2, a3)
     }
     glNormalPointer_3(a1, a2, a3) {
         if (JR.isInt(a1) && JR.isInt(a2) && JR.isInt(a3))
@@ -186,7 +186,7 @@ class JOGL11 extends JOGL10 {
         return this.glNormalPointer_3_int_int_int(a1, a2, a3)
     }
     glTexCoordPointer_4_int_int_int_Buffer(a1, a2, a3, a4) {
-        return super.glTexCoordPointer_4(a1, a2, a3, a4)
+        return JR.superCall(JOGL10, this, "glTexCoordPointer_4", "glTexCoordPointer_4", a1, a2, a3, a4)
     }
     glTexCoordPointer_4(a1, a2, a3, a4) {
         if (JR.isInt(a1) && JR.isInt(a2) && JR.isInt(a3) && JR.isInt(a4))
@@ -196,7 +196,7 @@ class JOGL11 extends JOGL10 {
         return this.glTexCoordPointer_4_int_int_int_int(a1, a2, a3, a4)
     }
     glVertexPointer_4_int_int_int_Buffer(a1, a2, a3, a4) {
-        return super.glVertexPointer_4(a1, a2, a3, a4)
+        return JR.superCall(JOGL10, this, "glVertexPointer_4", "glVertexPointer_4", a1, a2, a3, a4)
     }
     glVertexPointer_4(a1, a2, a3, a4) {
         if (JR.isInt(a1) && JR.isInt(a2) && JR.isInt(a3) && JR.isInt(a4))

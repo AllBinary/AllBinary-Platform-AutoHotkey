@@ -7,8 +7,12 @@ class SequentialAnimationInterface extends JObject {
     jinit_SequentialAnimationInterface_0() {
         return this
     }
-    
-    
+    getSize_0() {
+        throw JR.abstractMethod("getSize")
+    }
+    previousFrame_0() {
+        throw JR.abstractMethod("previousFrame")
+    }
 }
 
 

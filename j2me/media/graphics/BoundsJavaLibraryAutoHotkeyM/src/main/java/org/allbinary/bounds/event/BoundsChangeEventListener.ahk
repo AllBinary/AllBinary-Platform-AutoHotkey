@@ -7,7 +7,9 @@ class BoundsChangeEventListener extends JObject {
     jinit_BoundsChangeEventListener_0() {
         return this
     }
-    
+    onBoundsChangeEvent_1(l_boundsChangeEvent) {
+        throw JR.abstractMethod("onBoundsChangeEvent")
+    }
 }
 
 

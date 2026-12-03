@@ -7,7 +7,9 @@ class AnimationListener extends JObject {
     jinit_AnimationListener_0() {
         return this
     }
-    
+    onEnd_0() {
+        throw JR.abstractMethod("onEnd")
+    }
 }
 
 

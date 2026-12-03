@@ -7,7 +7,9 @@ class DownGameKeyEventListenerInterface extends JObject {
     jinit_DownGameKeyEventListenerInterface_0() {
         return this
     }
-    
+    onDownGameKeyEvent_1(l_gameKeyEvent) {
+        throw JR.abstractMethod("onDownGameKeyEvent")
+    }
 }
 
 

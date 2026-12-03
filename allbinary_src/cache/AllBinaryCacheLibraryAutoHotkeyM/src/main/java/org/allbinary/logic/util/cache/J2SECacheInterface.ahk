@@ -7,7 +7,9 @@ class J2SECacheInterface extends JObject {
     jinit_J2SECacheInterface_0() {
         return this
     }
-    
+    keySet_0() {
+        throw JR.abstractMethod("keySet")
+    }
 }
 
 

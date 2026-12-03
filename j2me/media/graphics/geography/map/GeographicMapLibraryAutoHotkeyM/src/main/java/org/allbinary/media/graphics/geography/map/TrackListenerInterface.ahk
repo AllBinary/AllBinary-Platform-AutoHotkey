@@ -6,7 +6,9 @@ class TrackListenerInterface extends JObject {
     jinit_TrackListenerInterface_0() {
         return this
     }
-    
+    finished_1(l_layerInterface) {
+        throw JR.abstractMethod("finished")
+    }
 }
 
 

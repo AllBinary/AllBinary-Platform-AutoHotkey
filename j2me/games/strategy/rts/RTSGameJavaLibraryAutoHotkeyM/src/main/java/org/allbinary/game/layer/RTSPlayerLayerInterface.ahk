@@ -7,11 +7,21 @@ class RTSPlayerLayerInterface extends JObject {
     jinit_RTSPlayerLayerInterface_0() {
         return this
     }
-    
-    
-    
-    
-    
+    getCapital_0() {
+        throw JR.abstractMethod("getCapital")
+    }
+    getRTSFormInput_0() {
+        throw JR.abstractMethod("getRTSFormInput")
+    }
+    add_1(l_sound) {
+        throw JR.abstractMethod("add")
+    }
+    getPlayerOwnedRTSLayers_0() {
+        throw JR.abstractMethod("getPlayerOwnedRTSLayers")
+    }
+    implmentsArtificialIntelligenceCompositeInterface_0() {
+        throw JR.abstractMethod("implmentsArtificialIntelligenceCompositeInterface")
+    }
 }
 
 

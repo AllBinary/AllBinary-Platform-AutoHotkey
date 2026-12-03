@@ -7,7 +7,9 @@ class GameMidletEventListener extends JObject {
     jinit_GameMidletEventListener_0() {
         return this
     }
-    
+    onGameEnd_1(l_eventObject) {
+        throw JR.abstractMethod("onGameEnd")
+    }
 }
 
 

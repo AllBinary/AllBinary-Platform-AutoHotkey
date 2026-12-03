@@ -7,8 +7,12 @@ class RotationAnimationInterfaceCompositeInterface extends JObject {
     jinit_RotationAnimationInterfaceCompositeInterface_0() {
         return this
     }
-    
-    
+    getRotationAnimationInterface_0() {
+        throw JR.abstractMethod("getRotationAnimationInterface")
+    }
+    setFrame_1(l_index) {
+        throw JR.abstractMethod("setFrame")
+    }
 }
 
 

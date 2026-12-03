@@ -29,7 +29,7 @@ class DirectoryOrIncludeFileExtensionBooleanFileVisitor extends IncludeFileExten
         }
     }
     visit_1_Any(a1) {
-        return super.visit_1_Any(a1)
+        return JR.superCall(IncludeFileExtensionsBooleanFileVisitor, this, "visit_1_Any", "visit_1", a1)
     }
     visit_1(a1) {
         if (JR.isA(a1, "AbFile"))

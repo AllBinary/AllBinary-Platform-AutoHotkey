@@ -80,7 +80,7 @@ class BasicEmailQueue extends BasicQueue {
         }
     }
     offer_1_Any(a1) {
-        return super.offer_1(a1)
+        return JR.superCall(BasicQueue, this, "offer_1", "offer_1", a1)
     }
     offer_1(a1) {
         if (JR.isA(a1, "EmailInterface"))
@@ -88,7 +88,7 @@ class BasicEmailQueue extends BasicQueue {
         return this.offer_1_Any(a1)
     }
     remove_1_Any(a1) {
-        return super.remove_1(a1)
+        return JR.superCall(BasicQueue, this, "remove_1", "remove_1", a1)
     }
     remove_1(a1) {
         if (JR.isA(a1, "EmailInterface"))

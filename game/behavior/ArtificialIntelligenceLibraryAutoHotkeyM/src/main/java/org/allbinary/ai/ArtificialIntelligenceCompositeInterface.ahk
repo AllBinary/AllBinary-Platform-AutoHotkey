@@ -6,7 +6,9 @@ class ArtificialIntelligenceCompositeInterface extends JObject {
     jinit_ArtificialIntelligenceCompositeInterface_0() {
         return this
     }
-    
+    getArtificialIntelligenceInterface_0() {
+        throw JR.abstractMethod("getArtificialIntelligenceInterface")
+    }
 }
 
 

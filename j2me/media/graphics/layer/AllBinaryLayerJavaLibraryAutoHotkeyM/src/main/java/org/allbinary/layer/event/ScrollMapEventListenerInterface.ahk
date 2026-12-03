@@ -7,7 +7,9 @@ class ScrollMapEventListenerInterface extends JObject {
     jinit_ScrollMapEventListenerInterface_0() {
         return this
     }
-    
+    onMoveEvent_1(l_layerManagerEvent) {
+        throw JR.abstractMethod("onMoveEvent")
+    }
 }
 
 

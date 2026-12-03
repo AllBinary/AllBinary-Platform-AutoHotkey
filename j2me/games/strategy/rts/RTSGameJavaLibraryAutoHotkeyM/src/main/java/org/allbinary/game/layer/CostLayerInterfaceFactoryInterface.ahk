@@ -7,7 +7,9 @@ class CostLayerInterfaceFactoryInterface extends JObject {
     jinit_CostLayerInterfaceFactoryInterface_0() {
         return this
     }
-    
+    getCost_0() {
+        throw JR.abstractMethod("getCost")
+    }
 }
 
 

@@ -6,7 +6,9 @@ class GameNotificationHudCompositeInterface extends JObject {
     jinit_GameNotificationHudCompositeInterface_0() {
         return this
     }
-    
+    getGameNotificationHud_0() {
+        throw JR.abstractMethod("getGameNotificationHud")
+    }
 }
 
 

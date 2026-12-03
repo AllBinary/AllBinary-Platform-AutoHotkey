@@ -6,7 +6,9 @@ class AllBinaryEventObjectFactoryInterface extends JObject {
     jinit_AllBinaryEventObjectFactoryInterface_0() {
         return this
     }
-    
+    getInstance_0() {
+        throw JR.abstractMethod("getInstance")
+    }
 }
 
 

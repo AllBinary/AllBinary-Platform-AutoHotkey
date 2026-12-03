@@ -7,8 +7,12 @@ class StoreFrontInventoryStatisticsInterface extends JObject {
     jinit_StoreFrontInventoryStatisticsInterface_0() {
         return this
     }
-    
-    
+    getNumber_0() {
+        throw JR.abstractMethod("getNumber")
+    }
+    getTotal_0() {
+        throw JR.abstractMethod("getTotal")
+    }
 }
 
 

@@ -7,7 +7,9 @@ class BuildingEventListenerInterface extends JObject {
     jinit_BuildingEventListenerInterface_0() {
         return this
     }
-    
+    onBuildingEvent_1(l_event) {
+        throw JR.abstractMethod("onBuildingEvent")
+    }
 }
 
 

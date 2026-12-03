@@ -7,11 +7,21 @@ class MouseActionScriptInputInterface extends JObject {
     jinit_MouseActionScriptInputInterface_0() {
         return this
     }
-    
-    
-    
-    
-    
+    setPoint_1(l_point) {
+        throw JR.abstractMethod("setPoint")
+    }
+    getPoint_0() {
+        throw JR.abstractMethod("getPoint")
+    }
+    getButtonClicks_0() {
+        throw JR.abstractMethod("getButtonClicks")
+    }
+    setButtonClicks_1(l_buttons) {
+        throw JR.abstractMethod("setButtonClicks")
+    }
+    log_0() {
+        throw JR.abstractMethod("log")
+    }
 }
 
 

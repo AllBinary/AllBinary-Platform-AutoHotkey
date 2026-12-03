@@ -7,8 +7,12 @@ class GameInputInterface extends JObject {
     jinit_GameInputInterface_0() {
         return this
     }
-    
-    
+    processInput_1(l_layerManager) {
+        throw JR.abstractMethod("processInput")
+    }
+    initInputProcessors_0() {
+        throw JR.abstractMethod("initInputProcessors")
+    }
 }
 
 

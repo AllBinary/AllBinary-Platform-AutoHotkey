@@ -6,7 +6,9 @@ class TransformInfoObjectConfigGeneratorInterface extends JObject {
     jinit_TransformInfoObjectConfigGeneratorInterface_0() {
         return this
     }
-    
+    process_1(l_input) {
+        throw JR.abstractMethod("process")
+    }
 }
 
 

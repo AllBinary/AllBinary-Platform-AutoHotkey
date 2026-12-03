@@ -111,7 +111,7 @@ class AndroidTitleProgressBar extends ProgressCanvas {
     paint_1(l_graphics) {
     }
     init_1_AllBinaryMidlet(a1) {
-        return super.init_1(a1)
+        return JR.superCall(ProgressCanvas, this, "init_1", "init_1", a1)
     }
     init_1(a1) {
         if (JR.isA(a1, "ProgressActivityInterface"))

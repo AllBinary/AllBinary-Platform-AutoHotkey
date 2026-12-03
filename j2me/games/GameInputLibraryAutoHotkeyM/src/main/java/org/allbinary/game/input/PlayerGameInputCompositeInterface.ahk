@@ -7,7 +7,9 @@ class PlayerGameInputCompositeInterface extends JObject {
     jinit_PlayerGameInputCompositeInterface_0() {
         return this
     }
-    
+    getPlayerGameInput_0() {
+        throw JR.abstractMethod("getPlayerGameInput")
+    }
 }
 
 

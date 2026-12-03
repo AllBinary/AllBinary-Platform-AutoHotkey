@@ -7,8 +7,12 @@ class ResourceRelativeRelationshipFactoryInterface extends JObject {
     jinit_ResourceRelativeRelationshipFactoryInterface_0() {
         return this
     }
-    
-    
+    getResourceRelativeRelationshipList_1(l_resource) {
+        throw JR.abstractMethod("getResourceRelativeRelationshipList")
+    }
+    addResourceRelativeRelationship_2(l_resource, l_relativeRelationship) {
+        throw JR.abstractMethod("addResourceRelativeRelationship")
+    }
 }
 
 

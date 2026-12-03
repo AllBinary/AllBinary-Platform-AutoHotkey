@@ -244,100 +244,288 @@ class GL10 extends JObject {
     jinit_GL10_0() {
         return this
     }
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+    glActiveTexture_1(l_texture) {
+        throw JR.abstractMethod("glActiveTexture")
+    }
+    glAlphaFunc_2(l_func, l_ref) {
+        throw JR.abstractMethod("glAlphaFunc")
+    }
+    glBindTexture_2(l_target, l_texture) {
+        throw JR.abstractMethod("glBindTexture")
+    }
+    glBlendFunc_2(l_sfactor, l_dfactor) {
+        throw JR.abstractMethod("glBlendFunc")
+    }
+    glClear_1(l_mask) {
+        throw JR.abstractMethod("glClear")
+    }
+    glClearColor_4(l_red, l_green, l_blue, l_alpha) {
+        throw JR.abstractMethod("glClearColor")
+    }
+    glClearDepthf_1(l_depth) {
+        throw JR.abstractMethod("glClearDepthf")
+    }
+    glClearStencil_1(l_s) {
+        throw JR.abstractMethod("glClearStencil")
+    }
+    glClientActiveTexture_1(l_texture) {
+        throw JR.abstractMethod("glClientActiveTexture")
+    }
+    glColor4f_4(l_red, l_green, l_blue, l_alpha) {
+        throw JR.abstractMethod("glColor4f")
+    }
+    glColorMask_4(l_red, l_green, l_blue, l_alpha) {
+        throw JR.abstractMethod("glColorMask")
+    }
+    glColorPointer_4(l_size, l_type, l_stride, l_pointer) {
+        throw JR.abstractMethod("glColorPointer")
+    }
+    glCompressedTexImage2D_8(l_target, l_level, l_internalformat, l_width, l_height, l_border, l_imageSize, l_data) {
+        throw JR.abstractMethod("glCompressedTexImage2D")
+    }
+    glCompressedTexSubImage2D_9(l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_imageSize, l_data) {
+        throw JR.abstractMethod("glCompressedTexSubImage2D")
+    }
+    glCopyTexImage2D_8(l_target, l_level, l_internalformat, l_x, l_y, l_width, l_height, l_border) {
+        throw JR.abstractMethod("glCopyTexImage2D")
+    }
+    glCopyTexSubImage2D_8(l_target, l_level, l_xoffset, l_yoffset, l_x, l_y, l_width, l_height) {
+        throw JR.abstractMethod("glCopyTexSubImage2D")
+    }
+    glCullFace_1(l_mode) {
+        throw JR.abstractMethod("glCullFace")
+    }
+    glDeleteTextures_3(l_n, l_textures, l_offset) {
+        throw JR.abstractMethod("glDeleteTextures")
+    }
+    glDeleteTextures_2(l_n, l_textures) {
+        throw JR.abstractMethod("glDeleteTextures")
+    }
+    glDepthFunc_1(l_func) {
+        throw JR.abstractMethod("glDepthFunc")
+    }
+    glDepthMask_1(l_flag) {
+        throw JR.abstractMethod("glDepthMask")
+    }
+    glDepthRangef_2(l_zNear, l_zFar) {
+        throw JR.abstractMethod("glDepthRangef")
+    }
+    glDisable_1(l_cap) {
+        throw JR.abstractMethod("glDisable")
+    }
+    glDisableClientState_1(l_array) {
+        throw JR.abstractMethod("glDisableClientState")
+    }
+    glDrawArrays_3(l_mode, l_first, l_count) {
+        throw JR.abstractMethod("glDrawArrays")
+    }
+    glDrawElements_4(l_mode, l_count, l_type, l_indices) {
+        throw JR.abstractMethod("glDrawElements")
+    }
+    glEnable_1(l_cap) {
+        throw JR.abstractMethod("glEnable")
+    }
+    glEnableClientState_1(l_array) {
+        throw JR.abstractMethod("glEnableClientState")
+    }
+    glFinish_0() {
+        throw JR.abstractMethod("glFinish")
+    }
+    glFlush_0() {
+        throw JR.abstractMethod("glFlush")
+    }
+    glFogf_2(l_pname, l_param) {
+        throw JR.abstractMethod("glFogf")
+    }
+    glFogfv_3(l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glFogfv")
+    }
+    glFogfv_2(l_pname, l_params) {
+        throw JR.abstractMethod("glFogfv")
+    }
+    glFrontFace_1(l_mode) {
+        throw JR.abstractMethod("glFrontFace")
+    }
+    glFrustumf_6(l_left, l_right, l_bottom, l_top, l_zNear, l_zFar) {
+        throw JR.abstractMethod("glFrustumf")
+    }
+    glGenTextures_3(l_n, l_textures, l_offset) {
+        throw JR.abstractMethod("glGenTextures")
+    }
+    glGenTextures_2(l_n, l_textures) {
+        throw JR.abstractMethod("glGenTextures")
+    }
+    glGetError_0() {
+        throw JR.abstractMethod("glGetError")
+    }
+    glGetIntegerv_3(l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glGetIntegerv")
+    }
+    glGetIntegerv_2(l_pname, l_params) {
+        throw JR.abstractMethod("glGetIntegerv")
+    }
+    glGetString_1(l_name) {
+        throw JR.abstractMethod("glGetString")
+    }
+    glHint_2(l_target, l_mode) {
+        throw JR.abstractMethod("glHint")
+    }
+    glLightModelf_2(l_pname, l_param) {
+        throw JR.abstractMethod("glLightModelf")
+    }
+    glLightModelfv_3(l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glLightModelfv")
+    }
+    glLightModelfv_2(l_pname, l_params) {
+        throw JR.abstractMethod("glLightModelfv")
+    }
+    glLightf_3(l_light, l_pname, l_param) {
+        throw JR.abstractMethod("glLightf")
+    }
+    glLightfv_4(l_light, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glLightfv")
+    }
+    glLightfv_3(l_light, l_pname, l_params) {
+        throw JR.abstractMethod("glLightfv")
+    }
+    glLineWidth_1(l_width) {
+        throw JR.abstractMethod("glLineWidth")
+    }
+    glLoadIdentity_0() {
+        throw JR.abstractMethod("glLoadIdentity")
+    }
+    glLoadMatrixf_2(l_m, l_offset) {
+        throw JR.abstractMethod("glLoadMatrixf")
+    }
+    glLoadMatrixf_1(l_m) {
+        throw JR.abstractMethod("glLoadMatrixf")
+    }
+    glLogicOp_1(l_opcode) {
+        throw JR.abstractMethod("glLogicOp")
+    }
+    glMaterialf_3(l_face, l_pname, l_param) {
+        throw JR.abstractMethod("glMaterialf")
+    }
+    glMaterialfv_4(l_face, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glMaterialfv")
+    }
+    glMaterialfv_3(l_face, l_pname, l_params) {
+        throw JR.abstractMethod("glMaterialfv")
+    }
+    glMatrixMode_1(l_mode) {
+        throw JR.abstractMethod("glMatrixMode")
+    }
+    glMultMatrixf_2(l_m, l_offset) {
+        throw JR.abstractMethod("glMultMatrixf")
+    }
+    glMultMatrixf_1(l_m) {
+        throw JR.abstractMethod("glMultMatrixf")
+    }
+    glMultiTexCoord4f_5(l_target, l_s, l_t, l_r, l_q) {
+        throw JR.abstractMethod("glMultiTexCoord4f")
+    }
+    glNormal3f_3(l_nx, l_ny, l_nz) {
+        throw JR.abstractMethod("glNormal3f")
+    }
+    glNormalPointer_3(l_type, l_stride, l_pointer) {
+        throw JR.abstractMethod("glNormalPointer")
+    }
+    glOrthof_6(l_left, l_right, l_bottom, l_top, l_zNear, l_zFar) {
+        throw JR.abstractMethod("glOrthof")
+    }
+    glPixelStorei_2(l_pname, l_param) {
+        throw JR.abstractMethod("glPixelStorei")
+    }
+    glPointSize_1(l_size) {
+        throw JR.abstractMethod("glPointSize")
+    }
+    glPolygonOffset_2(l_factor, l_units) {
+        throw JR.abstractMethod("glPolygonOffset")
+    }
+    glPopMatrix_0() {
+        throw JR.abstractMethod("glPopMatrix")
+    }
+    glPushMatrix_0() {
+        throw JR.abstractMethod("glPushMatrix")
+    }
+    glReadPixels_7(l_x, l_y, l_width, l_height, l_format, l_type, l_pixels) {
+        throw JR.abstractMethod("glReadPixels")
+    }
+    glRotatef_4(l_angle, l_x, l_y, l_z) {
+        throw JR.abstractMethod("glRotatef")
+    }
+    glRotatex_4(l_angle, l_x, l_y, l_z) {
+        throw JR.abstractMethod("glRotatex")
+    }
+    glSampleCoverage_2(l_value, l_invert) {
+        throw JR.abstractMethod("glSampleCoverage")
+    }
+    glScalef_3(l_x, l_y, l_z) {
+        throw JR.abstractMethod("glScalef")
+    }
+    glScalex_3(l_x, l_y, l_z) {
+        throw JR.abstractMethod("glScalex")
+    }
+    glScissor_4(l_x, l_y, l_width, l_height) {
+        throw JR.abstractMethod("glScissor")
+    }
+    glShadeModel_1(l_mode) {
+        throw JR.abstractMethod("glShadeModel")
+    }
+    glStencilFunc_3(l_func, l_ref, l_mask) {
+        throw JR.abstractMethod("glStencilFunc")
+    }
+    glStencilMask_1(l_mask) {
+        throw JR.abstractMethod("glStencilMask")
+    }
+    glStencilOp_3(l_fail, l_zfail, l_zpass) {
+        throw JR.abstractMethod("glStencilOp")
+    }
+    glTexCoordPointer_4(l_size, l_type, l_stride, l_pointer) {
+        throw JR.abstractMethod("glTexCoordPointer")
+    }
+    glTexEnvf_3(l_target, l_pname, l_param) {
+        throw JR.abstractMethod("glTexEnvf")
+    }
+    glTexEnvfv_4(l_target, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glTexEnvfv")
+    }
+    glTexEnvfv_3(l_target, l_pname, l_params) {
+        throw JR.abstractMethod("glTexEnvfv")
+    }
+    glTexImage2D_9(l_target, l_level, l_internalformat, l_width, l_height, l_border, l_format, l_type, l_pixels) {
+        throw JR.abstractMethod("glTexImage2D")
+    }
+    glTexParameterf_3(l_target, l_pname, l_param) {
+        throw JR.abstractMethod("glTexParameterf")
+    }
+    glTexParameteri_3(l_target, l_pname, l_param) {
+        throw JR.abstractMethod("glTexParameteri")
+    }
+    glTexSubImage2D_9(l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_type, l_pixels) {
+        throw JR.abstractMethod("glTexSubImage2D")
+    }
+    glTranslatef_3(l_x, l_y, l_z) {
+        throw JR.abstractMethod("glTranslatef")
+    }
+    glVertexPointer_4(l_size, l_type, l_stride, l_pointer) {
+        throw JR.abstractMethod("glVertexPointer")
+    }
+    glViewport_4(l_x, l_y, l_width, l_height) {
+        throw JR.abstractMethod("glViewport")
+    }
+    glBegin_1(l_i) {
+        throw JR.abstractMethod("glBegin")
+    }
+    glEnd_0() {
+        throw JR.abstractMethod("glEnd")
+    }
+    glVertex3f_3(l_f, l_f2, l_f3) {
+        throw JR.abstractMethod("glVertex3f")
+    }
+    glPolygonMode_2(l_i, l_i1) {
+        throw JR.abstractMethod("glPolygonMode")
+    }
 }
 
 

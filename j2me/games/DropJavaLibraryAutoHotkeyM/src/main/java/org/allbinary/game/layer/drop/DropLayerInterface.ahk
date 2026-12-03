@@ -7,7 +7,9 @@ class DropLayerInterface extends JObject {
     jinit_DropLayerInterface_0() {
         return this
     }
-    
+    getDroppedLayer_0() {
+        throw JR.abstractMethod("getDroppedLayer")
+    }
 }
 
 

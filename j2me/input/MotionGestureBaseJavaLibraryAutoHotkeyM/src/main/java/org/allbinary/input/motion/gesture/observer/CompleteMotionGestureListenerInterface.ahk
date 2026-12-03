@@ -6,7 +6,9 @@ class CompleteMotionGestureListenerInterface extends JObject {
     jinit_CompleteMotionGestureListenerInterface_0() {
         return this
     }
-    
+    onMotionGestureCompleted_1(l_list) {
+        throw JR.abstractMethod("onMotionGestureCompleted")
+    }
 }
 
 

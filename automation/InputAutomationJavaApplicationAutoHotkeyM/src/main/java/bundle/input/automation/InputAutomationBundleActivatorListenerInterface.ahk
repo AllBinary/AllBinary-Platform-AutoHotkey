@@ -6,8 +6,12 @@ class InputAutomationBundleActivatorListenerInterface extends JObject {
     jinit_InputAutomationBundleActivatorListenerInterface_0() {
         return this
     }
-    
-    
+    registerAsService_0() {
+        throw JR.abstractMethod("registerAsService")
+    }
+    useServices_0() {
+        throw JR.abstractMethod("useServices")
+    }
 }
 
 

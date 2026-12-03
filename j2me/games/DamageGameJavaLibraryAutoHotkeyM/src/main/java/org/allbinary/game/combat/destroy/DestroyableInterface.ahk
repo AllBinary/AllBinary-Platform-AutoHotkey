@@ -7,7 +7,9 @@ class DestroyableInterface extends JObject {
     jinit_DestroyableInterface_0() {
         return this
     }
-    
+    isDestroyed_0() {
+        throw JR.abstractMethod("isDestroyed")
+    }
 }
 
 

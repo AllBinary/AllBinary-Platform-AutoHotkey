@@ -7,8 +7,12 @@ class DownKeyEventListenerInterface extends JObject {
     jinit_DownKeyEventListenerInterface_0() {
         return this
     }
-    
-    
+    onDownKeyEvent_1(l_keyInteger) {
+        throw JR.abstractMethod("onDownKeyEvent")
+    }
+    onDownKey_1(l_keyInteger) {
+        throw JR.abstractMethod("onDownKey")
+    }
 }
 
 

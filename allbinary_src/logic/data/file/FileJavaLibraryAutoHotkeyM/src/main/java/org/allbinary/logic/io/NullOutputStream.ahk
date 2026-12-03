@@ -25,7 +25,7 @@ class NullOutputStream extends OutputStream {
     close_0() {
     }
     write_1_byteA(a1) {
-        return super.write_1_byteA(a1)
+        return JR.superCall(OutputStream, this, "write_1_byteA", "write_1", a1)
     }
     write_1(a1) {
         if (JR.isInt(a1))

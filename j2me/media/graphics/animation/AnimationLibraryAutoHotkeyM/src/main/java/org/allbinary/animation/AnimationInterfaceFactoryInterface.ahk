@@ -7,8 +7,12 @@ class AnimationInterfaceFactoryInterface extends JObject {
     jinit_AnimationInterfaceFactoryInterface_0() {
         return this
     }
-    
-    
+    getInstance_1(l_instanceId) {
+        throw JR.abstractMethod("getInstance")
+    }
+    setInitialScale_1(l_scaleProperties) {
+        throw JR.abstractMethod("setInitialScale")
+    }
 }
 
 

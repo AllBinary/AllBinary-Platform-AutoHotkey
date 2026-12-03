@@ -7,9 +7,15 @@ class HitPointGameObjectInterface extends JObject {
     jinit_HitPointGameObjectInterface_0() {
         return this
     }
-    
-    
-    
+    isMoreThan_1(l_aFloat) {
+        throw JR.abstractMethod("isMoreThan")
+    }
+    isCloseDeath_0() {
+        throw JR.abstractMethod("isCloseDeath")
+    }
+    isDamaged_0() {
+        throw JR.abstractMethod("isDamaged")
+    }
 }
 
 

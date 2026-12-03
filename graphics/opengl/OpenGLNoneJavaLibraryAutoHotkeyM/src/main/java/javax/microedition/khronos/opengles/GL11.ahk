@@ -129,50 +129,138 @@ class GL11 extends JObject {
     jinit_GL11_0() {
         return this
     }
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+    glBindBuffer_2(l_target, l_buffer) {
+        throw JR.abstractMethod("glBindBuffer")
+    }
+    glBufferData_4(l_target, l_size, l_data, l_usage) {
+        throw JR.abstractMethod("glBufferData")
+    }
+    glBufferSubData_4(l_target, l_offset, l_size, l_data) {
+        throw JR.abstractMethod("glBufferSubData")
+    }
+    glClipPlanef_3(l_plane, l_equation, l_offset) {
+        throw JR.abstractMethod("glClipPlanef")
+    }
+    glClipPlanef_2(l_plane, l_equation) {
+        throw JR.abstractMethod("glClipPlanef")
+    }
+    glColor4ub_4(l_red, l_green, l_blue, l_alpha) {
+        throw JR.abstractMethod("glColor4ub")
+    }
+    glColorPointer_4(l_size, l_type, l_stride, l_offset) {
+        throw JR.abstractMethod("glColorPointer")
+    }
+    glDeleteBuffers_3(l_n, l_buffers, l_offset) {
+        throw JR.abstractMethod("glDeleteBuffers")
+    }
+    glDeleteBuffers_2(l_n, l_buffers) {
+        throw JR.abstractMethod("glDeleteBuffers")
+    }
+    glDrawElements_4(l_mode, l_count, l_type, l_offset) {
+        throw JR.abstractMethod("glDrawElements")
+    }
+    glGenBuffers_3(l_n, l_buffers, l_offset) {
+        throw JR.abstractMethod("glGenBuffers")
+    }
+    glGenBuffers_2(l_n, l_buffers) {
+        throw JR.abstractMethod("glGenBuffers")
+    }
+    glGetBufferParameteriv_4(l_target, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glGetBufferParameteriv")
+    }
+    glGetBufferParameteriv_3(l_target, l_pname, l_params) {
+        throw JR.abstractMethod("glGetBufferParameteriv")
+    }
+    glGetClipPlanef_3(l_pname, l_eqn, l_offset) {
+        throw JR.abstractMethod("glGetClipPlanef")
+    }
+    glGetClipPlanef_2(l_pname, l_eqn) {
+        throw JR.abstractMethod("glGetClipPlanef")
+    }
+    glGetFloatv_3(l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glGetFloatv")
+    }
+    glGetFloatv_2(l_pname, l_params) {
+        throw JR.abstractMethod("glGetFloatv")
+    }
+    glGetLightfv_4(l_light, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glGetLightfv")
+    }
+    glGetLightfv_3(l_light, l_pname, l_params) {
+        throw JR.abstractMethod("glGetLightfv")
+    }
+    glGetMaterialfv_4(l_face, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glGetMaterialfv")
+    }
+    glGetMaterialfv_3(l_face, l_pname, l_params) {
+        throw JR.abstractMethod("glGetMaterialfv")
+    }
+    glGetTexEnviv_4(l_env, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glGetTexEnviv")
+    }
+    glGetTexEnviv_3(l_env, l_pname, l_params) {
+        throw JR.abstractMethod("glGetTexEnviv")
+    }
+    glGetTexParameterfv_4(l_target, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glGetTexParameterfv")
+    }
+    glGetTexParameterfv_3(l_target, l_pname, l_params) {
+        throw JR.abstractMethod("glGetTexParameterfv")
+    }
+    glGetTexParameteriv_4(l_target, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glGetTexParameteriv")
+    }
+    glGetTexParameteriv_3(l_target, l_pname, l_params) {
+        throw JR.abstractMethod("glGetTexParameteriv")
+    }
+    glIsBuffer_1(l_buffer) {
+        throw JR.abstractMethod("glIsBuffer")
+    }
+    glIsEnabled_1(l_cap) {
+        throw JR.abstractMethod("glIsEnabled")
+    }
+    glIsTexture_1(l_texture) {
+        throw JR.abstractMethod("glIsTexture")
+    }
+    glNormalPointer_3(l_type, l_stride, l_offset) {
+        throw JR.abstractMethod("glNormalPointer")
+    }
+    glPointParameterf_2(l_pname, l_param) {
+        throw JR.abstractMethod("glPointParameterf")
+    }
+    glPointParameterfv_3(l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glPointParameterfv")
+    }
+    glPointParameterfv_2(l_pname, l_params) {
+        throw JR.abstractMethod("glPointParameterfv")
+    }
+    glTexCoordPointer_4(l_size, l_type, l_stride, l_offset) {
+        throw JR.abstractMethod("glTexCoordPointer")
+    }
+    glTexEnvi_3(l_target, l_pname, l_param) {
+        throw JR.abstractMethod("glTexEnvi")
+    }
+    glTexEnviv_4(l_target, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glTexEnviv")
+    }
+    glTexEnviv_3(l_target, l_pname, l_params) {
+        throw JR.abstractMethod("glTexEnviv")
+    }
+    glTexParameterfv_4(l_target, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glTexParameterfv")
+    }
+    glTexParameterfv_3(l_target, l_pname, l_params) {
+        throw JR.abstractMethod("glTexParameterfv")
+    }
+    glTexParameteriv_4(l_target, l_pname, l_params, l_offset) {
+        throw JR.abstractMethod("glTexParameteriv")
+    }
+    glTexParameteriv_3(l_target, l_pname, l_params) {
+        throw JR.abstractMethod("glTexParameteriv")
+    }
+    glVertexPointer_4(l_size, l_type, l_stride, l_offset) {
+        throw JR.abstractMethod("glVertexPointer")
+    }
 }
 
 

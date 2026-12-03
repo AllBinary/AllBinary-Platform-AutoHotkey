@@ -7,7 +7,9 @@ class PressGameKeyEventListenerInterface extends JObject {
     jinit_PressGameKeyEventListenerInterface_0() {
         return this
     }
-    
+    onPressGameKeyEvent_1(l_gameKeyEvent) {
+        throw JR.abstractMethod("onPressGameKeyEvent")
+    }
 }
 
 

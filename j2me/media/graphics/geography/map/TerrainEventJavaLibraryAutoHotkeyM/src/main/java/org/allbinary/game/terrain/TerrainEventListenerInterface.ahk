@@ -7,7 +7,9 @@ class TerrainEventListenerInterface extends JObject {
     jinit_TerrainEventListenerInterface_0() {
         return this
     }
-    
+    onTerrainEvent_1(l_trackingEvent) {
+        throw JR.abstractMethod("onTerrainEvent")
+    }
 }
 
 

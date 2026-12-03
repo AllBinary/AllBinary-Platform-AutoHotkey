@@ -116,7 +116,7 @@ class ColorAtActionScriptCondition extends BasicProfileActionScriptCondition {
         this.f_colorRangeInterface := l_colorRangeInterface
     }
     shouldProcess_1_Long(a1) {
-        return super.shouldProcess_1(a1)
+        return JR.superCall(BasicProfileActionScriptCondition, this, "shouldProcess_1", "shouldProcess_1", a1)
     }
     shouldProcess_1(a1) {
         if (JR.isInt(a1))

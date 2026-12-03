@@ -22,19 +22,19 @@ class MIDPUtil extends JObject {
         return MIDPUtil.f_instance
     }
     createImageWH_2(l_width, l_height) {
-        return Image.createImage_2(l_width, l_height)
+        return Image.createImageWH_2(l_width, l_height)
     }
     createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength) {
-        return Image.createImage_3(l_imageData, l_imageOffset, l_imageLength)
+        return Image.createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength)
     }
     createImageFromInputStream_1(l_inputStream) {
-        return Image.createImage_1(l_inputStream)
+        return Image.createImageFromInputStream_1(l_inputStream)
     }
     createPlayerFromInputStream_2(l_inputStream, l_type) {
-        return Manager.createPlayer_2(l_inputStream, l_type)
+        return Manager.createPlayerFromInputStream_2(l_inputStream, l_type)
     }
     appendItem_2(l_form, l_item) {
-        return l_form.append_1(l_item)
+        return l_form.appendItem_1(l_item)
     }
 }
 

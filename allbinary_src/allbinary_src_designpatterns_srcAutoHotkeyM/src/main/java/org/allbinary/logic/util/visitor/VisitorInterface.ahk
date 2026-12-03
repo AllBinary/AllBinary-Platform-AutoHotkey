@@ -6,7 +6,9 @@ class VisitorInterface extends JObject {
     jinit_VisitorInterface_0() {
         return this
     }
-    
+    visit_1(l_anyType) {
+        throw JR.abstractMethod("visit")
+    }
 }
 
 

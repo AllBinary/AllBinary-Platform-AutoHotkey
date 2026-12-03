@@ -6,8 +6,12 @@ class RootCategoryPropertiesInterface extends JObject {
     jinit_RootCategoryPropertiesInterface_0() {
         return this
     }
-    
-    
+    setRootFilePath_1(l_value) {
+        throw JR.abstractMethod("setRootFilePath")
+    }
+    getRootFilePath_0() {
+        throw JR.abstractMethod("getRootFilePath")
+    }
 }
 
 

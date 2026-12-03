@@ -7,7 +7,9 @@ class UserFactoryInterface extends JObject {
     jinit_UserFactoryInterface_0() {
         return this
     }
-    
+    getInstance_1(l_hashMap) {
+        throw JR.abstractMethod("getInstance")
+    }
 }
 
 

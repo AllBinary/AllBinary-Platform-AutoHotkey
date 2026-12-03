@@ -43,7 +43,7 @@ class TileLayerItem extends ABCustomItem {
         return super.getLabel_0()
     }
     setOwner_1_Displayable(a1) {
-        return super.setOwner_1_Displayable(a1)
+        return JR.superCall(ABCustomItem, this, "setOwner_1_Displayable", "setOwner_1", a1)
     }
     setOwner_1(a1) {
         if (JR.isA(a1, "Screen"))

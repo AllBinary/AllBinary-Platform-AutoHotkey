@@ -7,7 +7,9 @@ class ImageProcessedVisitor extends JObject {
     jinit_ImageProcessedVisitor_0() {
         return this
     }
-    
+    visit_3(l_generatedBufferedImage, l_nameEnding, l_index) {
+        throw JR.abstractMethod("visit")
+    }
 }
 
 

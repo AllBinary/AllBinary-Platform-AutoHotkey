@@ -6,7 +6,9 @@ class CompositeTransformInfoInterface extends JObject {
     jinit_CompositeTransformInfoInterface_0() {
         return this
     }
-    
+    getTransformInfoInterface_0() {
+        throw JR.abstractMethod("getTransformInfoInterface")
+    }
 }
 
 

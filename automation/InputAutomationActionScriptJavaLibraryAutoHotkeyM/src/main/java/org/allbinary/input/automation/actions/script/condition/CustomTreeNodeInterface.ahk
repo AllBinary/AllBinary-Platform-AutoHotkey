@@ -7,7 +7,9 @@ class CustomTreeNodeInterface extends JObject {
     jinit_CustomTreeNodeInterface_0() {
         return this
     }
-    
+    getJPopupMenu_0() {
+        throw JR.abstractMethod("getJPopupMenu")
+    }
 }
 
 

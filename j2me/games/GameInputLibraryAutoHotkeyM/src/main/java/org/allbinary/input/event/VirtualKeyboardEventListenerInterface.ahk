@@ -7,7 +7,9 @@ class VirtualKeyboardEventListenerInterface extends JObject {
     jinit_VirtualKeyboardEventListenerInterface_0() {
         return this
     }
-    
+    onVirtualKeyboardEvent_1(l_virtualKeyboardEvent) {
+        throw JR.abstractMethod("onVirtualKeyboardEvent")
+    }
 }
 
 

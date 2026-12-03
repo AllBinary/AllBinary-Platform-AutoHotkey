@@ -6,7 +6,9 @@ class ProfileActionScriptItemInterface extends JObject {
     jinit_ProfileActionScriptItemInterface_0() {
         return this
     }
-    
+    process_1(l_frame) {
+        throw JR.abstractMethod("process")
+    }
 }
 
 

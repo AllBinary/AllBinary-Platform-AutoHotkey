@@ -6,7 +6,9 @@ class DemoGameMidletJs extends JObject {
     jinit_DemoGameMidletJs_0() {
         return this
     }
-    
+    createDemoGameCanvasRunnableInterface_0() {
+        throw JR.abstractMethod("createDemoGameCanvasRunnableInterface")
+    }
 }
 
 

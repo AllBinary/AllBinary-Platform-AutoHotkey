@@ -7,7 +7,9 @@ class GameInitializedListenerInterface extends JObject {
     jinit_GameInitializedListenerInterface_0() {
         return this
     }
-    
+    onGameInitialized_1(l_gameInitializedEvent) {
+        throw JR.abstractMethod("onGameInitialized")
+    }
 }
 
 

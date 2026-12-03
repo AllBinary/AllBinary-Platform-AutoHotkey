@@ -7,7 +7,9 @@ class AutomaticCacheInterface extends JObject {
     jinit_AutomaticCacheInterface_0() {
         return this
     }
-    
+    get_1(l_key) {
+        throw JR.abstractMethod("get")
+    }
 }
 
 

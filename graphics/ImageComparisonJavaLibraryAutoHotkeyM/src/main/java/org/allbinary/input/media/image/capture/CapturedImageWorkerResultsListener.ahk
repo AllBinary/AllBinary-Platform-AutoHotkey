@@ -7,7 +7,9 @@ class CapturedImageWorkerResultsListener extends JObject {
     jinit_CapturedImageWorkerResultsListener_0() {
         return this
     }
-    
+    onCaptureEvent_1(l_capturedimageworkerresultsevent) {
+        throw JR.abstractMethod("onCaptureEvent")
+    }
 }
 
 

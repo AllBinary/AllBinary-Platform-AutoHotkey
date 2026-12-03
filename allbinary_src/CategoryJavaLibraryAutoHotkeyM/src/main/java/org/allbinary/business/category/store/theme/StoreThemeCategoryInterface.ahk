@@ -7,8 +7,12 @@ class StoreThemeCategoryInterface extends JObject {
     jinit_StoreThemeCategoryInterface_0() {
         return this
     }
-    
-    
+    addTheme_1(l_themeValidation) {
+        throw JR.abstractMethod("addTheme")
+    }
+    getThemes_0() {
+        throw JR.abstractMethod("getThemes")
+    }
 }
 
 

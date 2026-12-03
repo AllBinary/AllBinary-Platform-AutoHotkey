@@ -6,7 +6,9 @@ class BasicColorCompositeSetterInterface extends JObject {
     jinit_BasicColorCompositeSetterInterface_0() {
         return this
     }
-    
+    setBasicColorP_1(l_basicColor) {
+        throw JR.abstractMethod("setBasicColorP")
+    }
 }
 
 

@@ -109,7 +109,7 @@ class PathFinderGraphHackVisitor extends BasePathFinderGraphVisitor {
         }
     }
     visit_3_Any_BasicArrayList_BasicArrayList(a1, a2, a3) {
-        return super.visit_3_Any_BasicArrayList_BasicArrayList(a1, a2, a3)
+        return JR.superCall(BasePathFinderGraphVisitor, this, "visit_3_Any_BasicArrayList_BasicArrayList", "visit_3", a1, a2, a3)
     }
     visit_3(a1, a2, a3) {
         if (JR.isA(a1, "SimpleWeightedGraph") && JR.isA(a2, "BasicArrayList") && JR.isA(a3, "BasicArrayList"))
@@ -119,7 +119,7 @@ class PathFinderGraphHackVisitor extends BasePathFinderGraphVisitor {
         return this.visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList(a1, a2, a3)
     }
     isValid_1_Any(a1) {
-        return super.isValid_1_Any(a1)
+        return JR.superCall(BasePathFinderGraphVisitor, this, "isValid_1_Any", "isValid_1", a1)
     }
     isValid_1(a1) {
         if (JR.isA(a1, "GraphPath"))

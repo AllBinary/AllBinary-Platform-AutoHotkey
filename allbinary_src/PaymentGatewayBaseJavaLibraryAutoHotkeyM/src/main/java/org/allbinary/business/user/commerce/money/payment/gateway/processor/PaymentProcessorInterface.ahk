@@ -7,7 +7,9 @@ class PaymentProcessorInterface extends JObject {
     jinit_PaymentProcessorInterface_0() {
         return this
     }
-    
+    process_0() {
+        throw JR.abstractMethod("process")
+    }
 }
 
 

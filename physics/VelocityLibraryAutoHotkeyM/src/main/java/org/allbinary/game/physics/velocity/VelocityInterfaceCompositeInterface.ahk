@@ -6,7 +6,9 @@ class VelocityInterfaceCompositeInterface extends JObject {
     jinit_VelocityInterfaceCompositeInterface_0() {
         return this
     }
-    
+    getVelocityProperties_0() {
+        throw JR.abstractMethod("getVelocityProperties")
+    }
 }
 
 

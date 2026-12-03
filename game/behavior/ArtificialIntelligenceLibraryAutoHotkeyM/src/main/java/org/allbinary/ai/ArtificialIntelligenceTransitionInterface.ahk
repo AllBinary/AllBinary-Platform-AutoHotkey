@@ -6,7 +6,9 @@ class ArtificialIntelligenceTransitionInterface extends JObject {
     jinit_ArtificialIntelligenceTransitionInterface_0() {
         return this
     }
-    
+    transition_0() {
+        throw JR.abstractMethod("transition")
+    }
 }
 
 

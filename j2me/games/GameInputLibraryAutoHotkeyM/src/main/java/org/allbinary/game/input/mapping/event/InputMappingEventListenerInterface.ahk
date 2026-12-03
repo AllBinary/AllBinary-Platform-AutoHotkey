@@ -7,7 +7,9 @@ class InputMappingEventListenerInterface extends JObject {
     jinit_InputMappingEventListenerInterface_0() {
         return this
     }
-    
+    onInputMappingEvent_1(l_inputMappingEvent) {
+        throw JR.abstractMethod("onInputMappingEvent")
+    }
 }
 
 

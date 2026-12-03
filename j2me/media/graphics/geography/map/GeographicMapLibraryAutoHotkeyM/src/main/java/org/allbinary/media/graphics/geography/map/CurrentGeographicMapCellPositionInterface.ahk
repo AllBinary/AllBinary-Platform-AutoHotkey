@@ -6,7 +6,9 @@ class CurrentGeographicMapCellPositionInterface extends JObject {
     jinit_CurrentGeographicMapCellPositionInterface_0() {
         return this
     }
-    
+    getCurrentGeographicMapCellPosition_0() {
+        throw JR.abstractMethod("getCurrentGeographicMapCellPosition")
+    }
 }
 
 

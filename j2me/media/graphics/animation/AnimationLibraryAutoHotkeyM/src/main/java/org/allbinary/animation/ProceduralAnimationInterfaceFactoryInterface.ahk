@@ -7,7 +7,9 @@ class ProceduralAnimationInterfaceFactoryInterface extends JObject {
     jinit_ProceduralAnimationInterfaceFactoryInterface_0() {
         return this
     }
-    
+    getInstanceAnimation_1(l_animationInterface) {
+        throw JR.abstractMethod("getInstanceAnimation")
+    }
 }
 
 

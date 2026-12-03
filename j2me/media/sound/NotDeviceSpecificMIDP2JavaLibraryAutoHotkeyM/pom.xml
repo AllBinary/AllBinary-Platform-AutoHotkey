@@ -186,6 +186,114 @@
         </dependency>
         -->
 
+        <!-- AutoHotkey (as GNU Awk): ABCustomGaugeItem of NullCustomUIPreJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): GameStatisticsFactory of ApplicationStatisticsJ2MELibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): HardwareFactory of NoHardwareJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): KeyValuePersistance of GameConfigurationJ2MEJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): LogFormatUtil of LogJ2MEJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): MultiPlayerGameFeatureFactory of TempJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): NullThread of ThreadJ2MELibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): OpenGLESNullGraphicsFactory of OpenGLESBaseJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): OperatingSystemFactory of NoSystemJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): SWTJOGLProcessor of J2MEForJ2MEJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): NullGL10 of OpenGLNoneJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): TouchJ2ME of TouchJ2MENoneJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

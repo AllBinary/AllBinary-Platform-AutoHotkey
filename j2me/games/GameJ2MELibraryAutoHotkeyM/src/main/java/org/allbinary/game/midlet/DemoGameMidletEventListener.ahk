@@ -7,9 +7,15 @@ class DemoGameMidletEventListener extends JObject {
     jinit_DemoGameMidletEventListener_0() {
         return this
     }
-    
-    
-    
+    onDemoStart_0() {
+        throw JR.abstractMethod("onDemoStart")
+    }
+    onGameStart_0() {
+        throw JR.abstractMethod("onGameStart")
+    }
+    onDemoGameMidletEvent_1(l_demoGameMidletEvent) {
+        throw JR.abstractMethod("onDemoGameMidletEvent")
+    }
 }
 
 

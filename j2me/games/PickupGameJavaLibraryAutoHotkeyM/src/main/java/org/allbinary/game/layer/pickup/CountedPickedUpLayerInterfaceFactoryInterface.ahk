@@ -7,8 +7,12 @@ class CountedPickedUpLayerInterfaceFactoryInterface extends JObject {
     jinit_CountedPickedUpLayerInterfaceFactoryInterface_0() {
         return this
     }
-    
-    
+    getId_0() {
+        throw JR.abstractMethod("getId")
+    }
+    getTotal_0() {
+        throw JR.abstractMethod("getTotal")
+    }
 }
 
 

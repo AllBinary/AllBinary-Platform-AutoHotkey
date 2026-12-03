@@ -192,7 +192,7 @@ class RunnableCanvas extends MyCanvas {
         return JR.i32(-(1))
     }
     waitOnNotify_1_int(a1) {
-        return super.waitOnNotify_1(a1)
+        return JR.superCall(MyCanvas, this, "waitOnNotify_1", "waitOnNotify_1", a1)
     }
     waitOnNotify_1(a1) {
         if (JR.isInt(a1))

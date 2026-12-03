@@ -65,10 +65,10 @@ class PickupLayer extends MultiPlayerGameLayer {
         l_openGLSurfaceChangedInterface.set_1(l_gl)
     }
     set_1_CombatProperties(a1) {
-        return super.set_1_CombatProperties(a1)
+        return JR.superCall(MultiPlayerGameLayer, this, "set_1_CombatProperties", "set_1", a1)
     }
     set_1_CombatUpdatePlayer(a1) {
-        return super.set_1_CombatUpdatePlayer(a1)
+        return JR.superCall(MultiPlayerGameLayer, this, "set_1_CombatUpdatePlayer", "set_1", a1)
     }
     set_1(a1) {
         if (JR.isA(a1, "CombatProperties"))

@@ -6,8 +6,12 @@ class TransformDocumentInterface extends JObject {
     jinit_TransformDocumentInterface_0() {
         return this
     }
-    
-    
+    getBaseNode_0() {
+        throw JR.abstractMethod("getBaseNode")
+    }
+    getDoc_0() {
+        throw JR.abstractMethod("getDoc")
+    }
 }
 
 

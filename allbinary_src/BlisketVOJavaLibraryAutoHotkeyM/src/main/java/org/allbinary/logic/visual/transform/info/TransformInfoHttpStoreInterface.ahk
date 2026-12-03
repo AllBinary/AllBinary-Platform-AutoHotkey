@@ -7,8 +7,12 @@ class TransformInfoHttpStoreInterface extends JObject {
     jinit_TransformInfoHttpStoreInterface_0() {
         return this
     }
-    
-    
+    setStoreName_1(l_value) {
+        throw JR.abstractMethod("setStoreName")
+    }
+    getStoreName_0() {
+        throw JR.abstractMethod("getStoreName")
+    }
 }
 
 

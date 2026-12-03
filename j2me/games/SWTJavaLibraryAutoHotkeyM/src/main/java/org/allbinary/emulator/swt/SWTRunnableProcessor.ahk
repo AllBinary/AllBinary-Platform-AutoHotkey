@@ -24,7 +24,7 @@ class SWTRunnableProcessor extends SWTProcessor {
         this.f_runnable.run_0()
     }
     process_1_Display(a1) {
-        return super.process_1(a1)
+        return JR.superCall(SWTProcessor, this, "process_1", "process_1", a1)
     }
     process_1(a1) {
         if (JR.isA(a1, "EclipseDisplay"))

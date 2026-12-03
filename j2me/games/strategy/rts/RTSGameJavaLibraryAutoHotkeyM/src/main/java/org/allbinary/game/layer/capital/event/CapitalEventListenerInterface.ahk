@@ -7,7 +7,9 @@ class CapitalEventListenerInterface extends JObject {
     jinit_CapitalEventListenerInterface_0() {
         return this
     }
-    
+    onCapitalChangeEvent_1(l_event) {
+        throw JR.abstractMethod("onCapitalChangeEvent")
+    }
 }
 
 

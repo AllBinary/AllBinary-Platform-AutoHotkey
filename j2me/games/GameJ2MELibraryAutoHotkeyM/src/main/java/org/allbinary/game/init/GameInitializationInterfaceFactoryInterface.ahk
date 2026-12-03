@@ -6,7 +6,9 @@ class GameInitializationInterfaceFactoryInterface extends JObject {
     jinit_GameInitializationInterfaceFactoryInterface_0() {
         return this
     }
-    
+    getInstance_0() {
+        throw JR.abstractMethod("getInstance")
+    }
 }
 
 

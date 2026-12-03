@@ -7,7 +7,9 @@ class ColorCompositeInterface extends JObject {
     jinit_ColorCompositeInterface_0() {
         return this
     }
-    
+    getBasicColorP_0() {
+        throw JR.abstractMethod("getBasicColorP")
+    }
 }
 
 

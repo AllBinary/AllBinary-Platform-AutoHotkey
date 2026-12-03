@@ -7,8 +7,12 @@ class StoreFrontUsersStatisticsInterface extends JObject {
     jinit_StoreFrontUsersStatisticsInterface_0() {
         return this
     }
-    
-    
+    getNumberOfUsers_0() {
+        throw JR.abstractMethod("getNumberOfUsers")
+    }
+    getNumberOfUsersByRole_1(l_role) {
+        throw JR.abstractMethod("getNumberOfUsersByRole")
+    }
 }
 
 

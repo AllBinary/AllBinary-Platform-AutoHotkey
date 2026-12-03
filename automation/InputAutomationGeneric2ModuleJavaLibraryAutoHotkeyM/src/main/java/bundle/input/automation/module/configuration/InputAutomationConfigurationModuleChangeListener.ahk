@@ -6,8 +6,12 @@ class InputAutomationConfigurationModuleChangeListener extends JObject {
     jinit_InputAutomationConfigurationModuleChangeListener_0() {
         return this
     }
-    
-    
+    onAdd_1(l_inputAutomationConfigurationChangeEvent) {
+        throw JR.abstractMethod("onAdd")
+    }
+    onRemove_1(l_inputAutomationConfigurationChangeEvent) {
+        throw JR.abstractMethod("onRemove")
+    }
 }
 
 

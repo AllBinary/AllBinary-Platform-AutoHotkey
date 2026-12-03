@@ -7,7 +7,9 @@ class TickableInterface extends JObject {
     jinit_TickableInterface_0() {
         return this
     }
-    
+    processTick_1(l_allBinaryLayerManager) {
+        throw JR.abstractMethod("processTick")
+    }
 }
 
 

@@ -7,7 +7,9 @@ class InputAutomationModuleServiceInterface extends JObject {
     jinit_InputAutomationModuleServiceInterface_0() {
         return this
     }
-    
+    getInputAutomationModuleInterfaceArray_0() {
+        throw JR.abstractMethod("getInputAutomationModuleInterfaceArray")
+    }
 }
 
 

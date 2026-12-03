@@ -7,7 +7,9 @@ class GameFeatureListenerInterface extends JObject {
     jinit_GameFeatureListenerInterface_0() {
         return this
     }
-    
+    onGameFeatureChange_1(l_gameFeatureEvent) {
+        throw JR.abstractMethod("onGameFeatureChange")
+    }
 }
 
 

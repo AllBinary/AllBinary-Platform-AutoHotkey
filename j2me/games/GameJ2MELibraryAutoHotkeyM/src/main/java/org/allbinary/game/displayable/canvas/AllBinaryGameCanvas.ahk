@@ -1170,7 +1170,7 @@ class AllBinaryGameCanvas extends RunnableCanvas {
         return super.isPaused_0()
     }
     draw_1_GL(a1) {
-        return super.draw_1_GL(a1)
+        return JR.superCall(RunnableCanvas, this, "draw_1_GL", "draw_1", a1)
     }
     draw_1(a1) {
         if (JR.isA(a1, "Graphics"))

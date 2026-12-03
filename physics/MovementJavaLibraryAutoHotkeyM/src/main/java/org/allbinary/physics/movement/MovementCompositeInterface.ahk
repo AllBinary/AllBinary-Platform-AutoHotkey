@@ -6,7 +6,9 @@ class MovementCompositeInterface extends JObject {
     jinit_MovementCompositeInterface_0() {
         return this
     }
-    
+    getMovement_0() {
+        throw JR.abstractMethod("getMovement")
+    }
 }
 
 

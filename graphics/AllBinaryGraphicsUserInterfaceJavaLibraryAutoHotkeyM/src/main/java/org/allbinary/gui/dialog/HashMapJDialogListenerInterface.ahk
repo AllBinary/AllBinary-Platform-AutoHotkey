@@ -6,7 +6,9 @@ class HashMapJDialogListenerInterface extends JObject {
     jinit_HashMapJDialogListenerInterface_0() {
         return this
     }
-    
+    onHashMap_1(l_hashMap) {
+        throw JR.abstractMethod("onHashMap")
+    }
 }
 
 

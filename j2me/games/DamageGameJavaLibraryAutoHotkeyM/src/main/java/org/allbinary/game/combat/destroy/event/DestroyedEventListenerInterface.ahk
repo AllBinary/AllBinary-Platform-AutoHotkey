@@ -7,7 +7,9 @@ class DestroyedEventListenerInterface extends JObject {
     jinit_DestroyedEventListenerInterface_0() {
         return this
     }
-    
+    onDestroyed_1(l_destroyedEvent) {
+        throw JR.abstractMethod("onDestroyed")
+    }
 }
 
 

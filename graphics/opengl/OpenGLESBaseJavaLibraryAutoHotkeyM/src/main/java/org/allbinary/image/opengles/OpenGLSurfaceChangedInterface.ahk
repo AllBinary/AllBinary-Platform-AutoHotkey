@@ -6,7 +6,9 @@ class OpenGLSurfaceChangedInterface extends JObject {
     jinit_OpenGLSurfaceChangedInterface_0() {
         return this
     }
-    
+    set_1(l_gl) {
+        throw JR.abstractMethod("set")
+    }
 }
 
 

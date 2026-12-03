@@ -6,7 +6,9 @@ class GameKeyEventSourceInterface extends JObject {
     jinit_GameKeyEventSourceInterface_0() {
         return this
     }
-    
+    getSourceId_0() {
+        throw JR.abstractMethod("getSourceId")
+    }
 }
 
 

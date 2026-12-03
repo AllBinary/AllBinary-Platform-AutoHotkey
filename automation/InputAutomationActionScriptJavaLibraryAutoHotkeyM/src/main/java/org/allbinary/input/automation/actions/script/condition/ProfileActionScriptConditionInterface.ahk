@@ -7,9 +7,15 @@ class ProfileActionScriptConditionInterface extends JObject {
     jinit_ProfileActionScriptConditionInterface_0() {
         return this
     }
-    
-    
-    
+    addProcessor_1(l_profileActionProcessorInterface) {
+        throw JR.abstractMethod("addProcessor")
+    }
+    removeProcessor_1(l_profileActionProcessorInterface) {
+        throw JR.abstractMethod("removeProcessor")
+    }
+    shouldProcess_1(l_frame) {
+        throw JR.abstractMethod("shouldProcess")
+    }
 }
 
 

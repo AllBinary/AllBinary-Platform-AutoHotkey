@@ -6,7 +6,9 @@ class TransformTemplateInterface extends JObject {
     jinit_TransformTemplateInterface_0() {
         return this
     }
-    
+    getName_0() {
+        throw JR.abstractMethod("getName")
+    }
 }
 
 

@@ -7,9 +7,15 @@ class RotationAnimationInterface extends JObject {
     jinit_RotationAnimationInterface_0() {
         return this
     }
-    
-    
-    
+    getAngleInfoP_0() {
+        throw JR.abstractMethod("getAngleInfoP")
+    }
+    nextRotation_0() {
+        throw JR.abstractMethod("nextRotation")
+    }
+    previousRotation_0() {
+        throw JR.abstractMethod("previousRotation")
+    }
 }
 
 

@@ -7,7 +7,9 @@ class GameNotificationListenerInterface extends JObject {
     jinit_GameNotificationListenerInterface_0() {
         return this
     }
-    
+    onGameNotificationEvent_1(l_gameNotificationEvent) {
+        throw JR.abstractMethod("onGameNotificationEvent")
+    }
 }
 
 

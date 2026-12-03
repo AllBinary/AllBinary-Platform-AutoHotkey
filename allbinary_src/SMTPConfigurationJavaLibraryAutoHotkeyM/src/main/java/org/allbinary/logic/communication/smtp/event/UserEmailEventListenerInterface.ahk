@@ -7,7 +7,9 @@ class UserEmailEventListenerInterface extends JObject {
     jinit_UserEmailEventListenerInterface_0() {
         return this
     }
-    
+    onEmailSendRequest_1(l_userEmailInfoEvent) {
+        throw JR.abstractMethod("onEmailSendRequest")
+    }
 }
 
 

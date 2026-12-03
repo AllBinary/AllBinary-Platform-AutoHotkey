@@ -31,7 +31,7 @@ class NullWriter extends Writer {
     close_0() {
     }
     write_1_charA(a1) {
-        return super.write_1_charA(a1)
+        return JR.superCall(Writer, this, "write_1_charA", "write_1", a1)
     }
     write_1(a1) {
         if (JR.isInt(a1))

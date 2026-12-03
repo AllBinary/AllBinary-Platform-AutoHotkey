@@ -37,9 +37,7 @@ class PreLogUtil extends JObject {
         l_message := LogFormatUtil.getInstance_0().get_4(l_className, l_functionName, l_specialMessage, l_exception)
         PlayN.log_0().error_2((PreLogUtil.f_LOG_SUCCESS . l_message), l_exception)
     }
-    static getClassName_1(l_anyType) {
-        throw JR.abstractMethod("getClassName")
-    }
+    
 }
 
 

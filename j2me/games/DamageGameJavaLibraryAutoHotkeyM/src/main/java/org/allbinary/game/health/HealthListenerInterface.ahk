@@ -6,7 +6,9 @@ class HealthListenerInterface extends JObject {
     jinit_HealthListenerInterface_0() {
         return this
     }
-    
+    onHealthChange_0() {
+        throw JR.abstractMethod("onHealthChange")
+    }
 }
 
 

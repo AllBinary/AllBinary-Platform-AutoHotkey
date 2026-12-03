@@ -7,7 +7,9 @@ class WaypointEventListenerInterface extends JObject {
     jinit_WaypointEventListenerInterface_0() {
         return this
     }
-    
+    onWaypointEvent_1(l_event) {
+        throw JR.abstractMethod("onWaypointEvent")
+    }
 }
 
 

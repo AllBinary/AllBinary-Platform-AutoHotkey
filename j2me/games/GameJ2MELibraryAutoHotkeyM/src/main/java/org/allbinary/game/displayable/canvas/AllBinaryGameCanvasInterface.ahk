@@ -7,7 +7,9 @@ class AllBinaryGameCanvasInterface extends JObject {
     jinit_AllBinaryGameCanvasInterface_0() {
         return this
     }
-    
+    getLayerManager_0() {
+        throw JR.abstractMethod("getLayerManager")
+    }
 }
 
 

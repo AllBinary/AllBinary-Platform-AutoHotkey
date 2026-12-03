@@ -28,7 +28,7 @@ class IncludeFileExtensionsBooleanFileVisitor extends BooleanFileVisitor {
         return false
     }
     visit_1_Any(a1) {
-        return super.visit_1_Any(a1)
+        return JR.superCall(BooleanFileVisitor, this, "visit_1_Any", "visit_1", a1)
     }
     visit_1(a1) {
         if (JR.isA(a1, "AbFile"))

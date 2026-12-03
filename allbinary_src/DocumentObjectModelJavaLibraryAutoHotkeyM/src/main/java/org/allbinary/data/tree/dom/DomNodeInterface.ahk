@@ -6,7 +6,9 @@ class DomNodeInterface extends JObject {
     jinit_DomNodeInterface_0() {
         return this
     }
-    
+    toXmlNode_1(l_document) {
+        throw JR.abstractMethod("toXmlNode")
+    }
 }
 
 

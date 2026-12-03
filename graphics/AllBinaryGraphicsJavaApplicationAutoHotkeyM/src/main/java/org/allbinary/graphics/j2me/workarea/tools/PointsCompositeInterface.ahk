@@ -6,7 +6,9 @@ class PointsCompositeInterface extends JObject {
     jinit_PointsCompositeInterface_0() {
         return this
     }
-    
+    getPointsInterface_0() {
+        throw JR.abstractMethod("getPointsInterface")
+    }
 }
 
 

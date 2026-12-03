@@ -6,7 +6,9 @@ class Annotation extends JObject {
     jinit_Annotation_0() {
         return this
     }
-    
+    annotationType_0() {
+        throw JR.abstractMethod("annotationType")
+    }
 }
 
 

@@ -6,8 +6,12 @@ class JTreeInterface extends JObject {
     jinit_JTreeInterface_0() {
         return this
     }
-    
-    
+    updateJTree_0() {
+        throw JR.abstractMethod("updateJTree")
+    }
+    getActionScriptJTree_0() {
+        throw JR.abstractMethod("getActionScriptJTree")
+    }
 }
 
 

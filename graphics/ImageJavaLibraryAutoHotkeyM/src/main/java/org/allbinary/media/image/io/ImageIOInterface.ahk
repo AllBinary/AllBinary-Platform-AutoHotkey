@@ -6,7 +6,9 @@ class ImageIOInterface extends JObject {
     jinit_ImageIOInterface_0() {
         return this
     }
-    
+    save_1(l_frame) {
+        throw JR.abstractMethod("save")
+    }
 }
 
 

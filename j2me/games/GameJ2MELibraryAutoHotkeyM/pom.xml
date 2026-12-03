@@ -570,6 +570,105 @@
             <optional>true</optional>
         </dependency>
 
+        <!-- AutoHotkey (as GNU Awk): AccelerometerSensorFactory of NoGyroSensorJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoGyroSensorJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): GDResources of GameResourceNoneJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): LicenseInitInfoUtil of FileLicenseInitInfoJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FileLicenseInitInfoJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): MIDPUtil of J2MEOnlyJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): MultiPlayerGameFeatureFactory of TempJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): ResourceUtil of PCResourceLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): TouchJ2ME of TouchJ2MENoneJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): BouncyCastleProvider of YourSecurityJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>YourSecurityJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): DataOutputStreamFactory of FileJ2SEJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FileJ2SEJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): URLGLOBALS of BasePreloaderFileJavaLibraryAutoHotkey is used by a dependency (an optional dependency of a dependency is not transitive, and the AutoHotkey check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BasePreloaderFileJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- AutoHotkey (as GNU Awk): AbPathData of LogJ2SEJavaLibraryAutoHotkey (getNameFromPath, getExtension, getExtensionIndex) is used by AbFilePath of BasePreloaderFileJavaLibraryAutoHotkey, which has it as an optional dependency (not transitive); the AbPathData of LogJ2MEJavaLibraryAutoHotkey lacks those methods, so the strict check reports them unresolved without it -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryAutoHotkey</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

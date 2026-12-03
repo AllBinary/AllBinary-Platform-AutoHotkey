@@ -7,8 +7,12 @@ class BaseMotionGestureEventListener extends JObject {
     jinit_BaseMotionGestureEventListener_0() {
         return this
     }
-    
-    
+    onMotionGestureEvent_1(l_motionGestureEvent) {
+        throw JR.abstractMethod("onMotionGestureEvent")
+    }
+    onScrolledMotionGestureEvent_1(l_motionGestureEvent) {
+        throw JR.abstractMethod("onScrolledMotionGestureEvent")
+    }
 }
 
 

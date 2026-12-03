@@ -6,7 +6,9 @@ class AccelerateableInterface extends JObject {
     jinit_AccelerateableInterface_0() {
         return this
     }
-    
+    accelerate_1(l_accelerate) {
+        throw JR.abstractMethod("accelerate")
+    }
 }
 
 

@@ -7,8 +7,12 @@ class BasicGameInputAutomationActionInterface extends JObject {
     jinit_BasicGameInputAutomationActionInterface_0() {
         return this
     }
-    
-    
+    attack_1(l_rectangle) {
+        throw JR.abstractMethod("attack")
+    }
+    target_1(l_rectangle) {
+        throw JR.abstractMethod("target")
+    }
 }
 
 

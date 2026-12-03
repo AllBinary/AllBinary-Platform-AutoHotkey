@@ -6,7 +6,9 @@ class PickupProcessorInterface extends JObject {
     jinit_PickupProcessorInterface_0() {
         return this
     }
-    
+    process_1(l_sourceLayerInterface) {
+        throw JR.abstractMethod("process")
+    }
 }
 
 

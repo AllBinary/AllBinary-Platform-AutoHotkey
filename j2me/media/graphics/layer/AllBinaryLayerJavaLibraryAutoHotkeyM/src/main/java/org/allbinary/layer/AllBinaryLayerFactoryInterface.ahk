@@ -6,7 +6,9 @@ class AllBinaryLayerFactoryInterface extends JObject {
     jinit_AllBinaryLayerFactoryInterface_0() {
         return this
     }
-    
+    getInstance_0() {
+        throw JR.abstractMethod("getInstance")
+    }
 }
 
 

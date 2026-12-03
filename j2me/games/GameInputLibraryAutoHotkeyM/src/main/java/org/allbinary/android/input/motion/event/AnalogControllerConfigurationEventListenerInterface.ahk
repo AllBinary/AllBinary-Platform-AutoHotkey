@@ -7,7 +7,9 @@ class AnalogControllerConfigurationEventListenerInterface extends JObject {
     jinit_AnalogControllerConfigurationEventListenerInterface_0() {
         return this
     }
-    
+    onAnalogControllerConfigurationEvent_1(l_analogControllerConfigurationEvent) {
+        throw JR.abstractMethod("onAnalogControllerConfigurationEvent")
+    }
 }
 
 

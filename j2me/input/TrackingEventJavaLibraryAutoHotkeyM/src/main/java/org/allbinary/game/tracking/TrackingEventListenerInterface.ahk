@@ -7,7 +7,9 @@ class TrackingEventListenerInterface extends JObject {
     jinit_TrackingEventListenerInterface_0() {
         return this
     }
-    
+    onMovement_1(l_trackingEvent) {
+        throw JR.abstractMethod("onMovement")
+    }
 }
 
 

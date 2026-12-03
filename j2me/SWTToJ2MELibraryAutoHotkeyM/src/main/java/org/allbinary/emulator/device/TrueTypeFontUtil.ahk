@@ -98,7 +98,7 @@ class TrueTypeFontUtil extends TrueTypeFontUtilBase {
         l_cellsPerRow5 := (this.f_CELLS_PER_ROW * 5)
         l_cellsPerRow6 := (this.f_CELLS_PER_ROW * 6)
         l_cellsPerRow7 := (this.f_CELLS_PER_ROW * 7)
-        l_image := Image.createImage_2(this.f_textureSize, this.f_textureSize)
+        l_image := Image.createImageWH_2(this.f_textureSize, this.f_textureSize)
         l_graphics := l_image.getGraphics_0()
         l_graphics.setColor_1(l_basicColor.intValue_0())
         l_biggestHeight := 0

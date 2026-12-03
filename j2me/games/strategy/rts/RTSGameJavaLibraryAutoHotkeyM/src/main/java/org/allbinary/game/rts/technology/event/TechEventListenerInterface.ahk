@@ -7,7 +7,9 @@ class TechEventListenerInterface extends JObject {
     jinit_TechEventListenerInterface_0() {
         return this
     }
-    
+    onTechEvent_1(l_event) {
+        throw JR.abstractMethod("onTechEvent")
+    }
 }
 
 

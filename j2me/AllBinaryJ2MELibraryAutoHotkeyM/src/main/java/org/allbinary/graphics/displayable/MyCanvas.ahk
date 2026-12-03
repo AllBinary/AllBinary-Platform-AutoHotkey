@@ -130,7 +130,7 @@ class MyCanvas extends Canvas {
     nextSong_3(l_nextSongSound, l_leftVolume, l_rightVolume) {
     }
     draw_1_GL(a1) {
-        return super.draw_1(a1)
+        return JR.superCall(Canvas, this, "draw_1", "draw_1", a1)
     }
     draw_1(a1) {
         if (JR.isA(a1, "Graphics"))

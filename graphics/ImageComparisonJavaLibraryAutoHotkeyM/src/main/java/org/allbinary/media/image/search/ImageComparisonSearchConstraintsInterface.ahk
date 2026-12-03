@@ -6,7 +6,9 @@ class ImageComparisonSearchConstraintsInterface extends JObject {
     jinit_ImageComparisonSearchConstraintsInterface_0() {
         return this
     }
-    
+    getStatisticalMatchConstraintsVector_0() {
+        throw JR.abstractMethod("getStatisticalMatchConstraintsVector")
+    }
 }
 
 

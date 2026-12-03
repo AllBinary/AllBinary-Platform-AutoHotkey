@@ -7,10 +7,18 @@ class CompoundAnimationInterface extends JObject {
     jinit_CompoundAnimationInterface_0() {
         return this
     }
-    
-    
-    
-    
+    nextAnimation_0() {
+        throw JR.abstractMethod("nextAnimation")
+    }
+    previousAnimation_0() {
+        throw JR.abstractMethod("previousAnimation")
+    }
+    setAnimation_1(l_index) {
+        throw JR.abstractMethod("setAnimation")
+    }
+    getCurrentAnimation_0() {
+        throw JR.abstractMethod("getCurrentAnimation")
+    }
 }
 
 

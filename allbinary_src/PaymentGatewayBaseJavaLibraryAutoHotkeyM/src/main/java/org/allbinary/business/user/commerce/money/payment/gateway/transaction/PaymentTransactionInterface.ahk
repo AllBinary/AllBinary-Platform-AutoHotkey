@@ -7,7 +7,9 @@ class PaymentTransactionInterface extends JObject {
     jinit_PaymentTransactionInterface_0() {
         return this
     }
-    
+    getOrderHistory_0() {
+        throw JR.abstractMethod("getOrderHistory")
+    }
 }
 
 

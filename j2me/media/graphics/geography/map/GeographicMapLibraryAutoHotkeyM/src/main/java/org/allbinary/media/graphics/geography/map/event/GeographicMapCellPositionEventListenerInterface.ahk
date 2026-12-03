@@ -7,8 +7,12 @@ class GeographicMapCellPositionEventListenerInterface extends JObject {
     jinit_GeographicMapCellPositionEventListenerInterface_0() {
         return this
     }
-    
-    
+    onGeographicMapCellPositionEvent_1(l_geographicMapCellPositionEvent) {
+        throw JR.abstractMethod("onGeographicMapCellPositionEvent")
+    }
+    onRemoveGeographicMapCellPositionEvent_1(l_geographicMapCellPositionEvent) {
+        throw JR.abstractMethod("onRemoveGeographicMapCellPositionEvent")
+    }
 }
 
 

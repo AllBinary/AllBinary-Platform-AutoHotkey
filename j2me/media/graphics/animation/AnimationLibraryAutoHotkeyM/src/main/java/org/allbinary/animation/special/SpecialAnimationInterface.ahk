@@ -7,8 +7,12 @@ class SpecialAnimationInterface extends JObject {
     jinit_SpecialAnimationInterface_0() {
         return this
     }
-    
-    
+    setLastFrame_0() {
+        throw JR.abstractMethod("setLastFrame")
+    }
+    isComplete_0() {
+        throw JR.abstractMethod("isComplete")
+    }
 }
 
 

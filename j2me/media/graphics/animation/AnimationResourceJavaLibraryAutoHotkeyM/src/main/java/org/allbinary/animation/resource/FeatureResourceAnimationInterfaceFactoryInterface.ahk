@@ -7,7 +7,9 @@ class FeatureResourceAnimationInterfaceFactoryInterface extends JObject {
     jinit_FeatureResourceAnimationInterfaceFactoryInterface_0() {
         return this
     }
-    
+    getHashtable_0() {
+        throw JR.abstractMethod("getHashtable")
+    }
 }
 
 

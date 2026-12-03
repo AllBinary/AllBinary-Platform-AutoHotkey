@@ -223,16 +223,16 @@ class ImageCopyUtil extends JObject {
             l_width := l_originalImage.getWidth_0()
             l_height := l_originalImage.getHeight_0()
             l_i := 0
-            jforN91552 := true
-            while ((jforN91552 ? (jforN91552 := false, true) : (l_i++, true)) && ((l_i < l_height))) {
+            jforN91558 := true
+            while ((jforN91558 ? (jforN91558 := false, true) : (l_i++, true)) && ((l_i < l_height))) {
                 l_originalImageData.getPixels_5(0, l_i, l_width, l_originalPixelArray, (JR.i32(l_i * l_width)))
             }
             l_index := l_halfWidthDelta
-            jforN91702 := true
-            while ((jforN91702 ? (jforN91702 := false, true) : (l_index++, true)) && ((l_index < l_width))) {
+            jforN91708 := true
+            while ((jforN91708 ? (jforN91708 := false, true) : (l_index++, true)) && ((l_index < l_width))) {
                 l_index2 := l_halfHeightDelta
-                jforN91710 := true
-                while ((jforN91710 ? (jforN91710 := false, true) : (l_index2++, true)) && ((l_index2 < l_height))) {
+                jforN91716 := true
+                while ((jforN91716 ? (jforN91716 := false, true) : (l_index2++, true)) && ((l_index2 < l_height))) {
                     l_newPixelArray[JR.i32(l_index + (JR.i32(l_index2 * l_width))) + 1] := l_originalPixelArray[JR.i32((JR.i32(l_index - l_halfWidthDelta)) + (JR.i32((JR.i32(l_index2 - l_halfHeightDelta)) * l_width))) + 1]
                 }
             }
@@ -248,16 +248,16 @@ class ImageCopyUtil extends JObject {
             l_width := l_originalImage.getWidth_0()
             l_height := l_originalImage.getHeight_0()
             l_i := 0
-            jforN90398 := true
-            while ((jforN90398 ? (jforN90398 := false, true) : (l_i++, true)) && ((l_i < l_height))) {
+            jforN90404 := true
+            while ((jforN90404 ? (jforN90404 := false, true) : (l_i++, true)) && ((l_i < l_height))) {
                 l_originalImageData.getPixels_5(0, l_i, l_width, l_originalPixelArray, (JR.i32(l_i * l_width)))
             }
             l_index := l_halfWidthDelta
-            jforN90548 := true
-            while ((jforN90548 ? (jforN90548 := false, true) : (l_index++, true)) && ((l_index < l_width))) {
+            jforN90554 := true
+            while ((jforN90554 ? (jforN90554 := false, true) : (l_index++, true)) && ((l_index < l_width))) {
                 l_index2 := l_halfHeightDelta
-                jforN90556 := true
-                while ((jforN90556 ? (jforN90556 := false, true) : (l_index2++, true)) && ((l_index2 < l_height))) {
+                jforN90562 := true
+                while ((jforN90562 ? (jforN90562 := false, true) : (l_index2++, true)) && ((l_index2 < l_height))) {
                     l_newPixelArray[JR.i32(l_index + (JR.i32(l_index2 * l_width))) + 1] := l_originalPixelArray[JR.i32((JR.i32(l_index - l_halfWidthDelta)) + (JR.i32((JR.i32(l_index2 - l_halfHeightDelta)) * l_width))) + 1]
                 }
             }

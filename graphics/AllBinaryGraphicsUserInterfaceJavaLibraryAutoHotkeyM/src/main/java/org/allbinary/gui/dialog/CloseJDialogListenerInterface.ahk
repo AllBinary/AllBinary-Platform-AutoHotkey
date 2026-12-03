@@ -6,7 +6,9 @@ class CloseJDialogListenerInterface extends JObject {
     jinit_CloseJDialogListenerInterface_0() {
         return this
     }
-    
+    onClose_0() {
+        throw JR.abstractMethod("onClose")
+    }
 }
 
 

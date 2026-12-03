@@ -61,7 +61,7 @@ class WorkWaypoint extends Waypoint {
         return 2
     }
     visit_1_PathFindingLayerInterface(a1) {
-        return super.visit_1(a1)
+        return JR.superCall(Waypoint, this, "visit_1", "visit_1", a1)
     }
     visit_1(a1) {
         if (JR.isA(a1, "UnitLayer"))

@@ -7,9 +7,15 @@ class TransactionResultEntityInterface extends JObject {
     jinit_TransactionResultEntityInterface_0() {
         return this
     }
-    
-    
-    
+    getTransactionResultInterface_1(l_orderNumber) {
+        throw JR.abstractMethod("getTransactionResultInterface")
+    }
+    remove_2(l_userName, l_orderNumber) {
+        throw JR.abstractMethod("remove")
+    }
+    add_3(l_userName, l_orderNumber, l_resultInterface) {
+        throw JR.abstractMethod("add")
+    }
 }
 
 

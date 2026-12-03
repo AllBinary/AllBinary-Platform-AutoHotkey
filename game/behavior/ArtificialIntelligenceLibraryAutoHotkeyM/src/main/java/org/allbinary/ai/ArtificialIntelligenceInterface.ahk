@@ -7,7 +7,9 @@ class ArtificialIntelligenceInterface extends JObject {
     jinit_ArtificialIntelligenceInterface_0() {
         return this
     }
-    
+    processAI_1(l_layerManager) {
+        throw JR.abstractMethod("processAI")
+    }
 }
 
 

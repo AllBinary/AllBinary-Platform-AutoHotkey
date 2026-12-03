@@ -6,7 +6,9 @@ class FileJDialogListenerInterface extends JObject {
     jinit_FileJDialogListenerInterface_0() {
         return this
     }
-    
+    onFiles_1(l_files) {
+        throw JR.abstractMethod("onFiles")
+    }
 }
 
 

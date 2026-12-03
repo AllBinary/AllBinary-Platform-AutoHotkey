@@ -6,7 +6,9 @@ class ServiceRegistration extends JObject {
     jinit_ServiceRegistration_0() {
         return this
     }
-    
+    getReference_0() {
+        throw JR.abstractMethod("getReference")
+    }
 }
 
 

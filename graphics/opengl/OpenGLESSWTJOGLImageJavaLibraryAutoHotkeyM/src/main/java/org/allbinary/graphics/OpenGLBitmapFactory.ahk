@@ -24,7 +24,7 @@ class OpenGLBitmapFactory extends PlatformBitmapBaseFactory {
         return OpenGLBitmapFactory.f_instance
     }
     createBitmap_3(l_width, l_height, l_config) {
-        return OpenGLBitmap().jinit_OpenGLBitmap_1(Image.createImage_2(l_width, l_height))
+        return OpenGLBitmap().jinit_OpenGLBitmap_1(Image.createImageWH_2(l_width, l_height))
     }
     decodeStream_1(l_inputStream) {
         return OpenGLBitmap().jinit_OpenGLBitmap_1(ImageFactory.getInstance_0().createImageFromInputStream_1(l_inputStream))

@@ -7,8 +7,12 @@ class PickedUpLayerInterface extends JObject {
     jinit_PickedUpLayerInterface_0() {
         return this
     }
-    
-    
+    getPickedUpLayerInterfaceFactoryInterface_0() {
+        throw JR.abstractMethod("getPickedUpLayerInterfaceFactoryInterface")
+    }
+    setPickedUp_0() {
+        throw JR.abstractMethod("setPickedUp")
+    }
 }
 
 

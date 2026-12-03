@@ -7,7 +7,9 @@ class DisplayChangeEventListener extends JObject {
     jinit_DisplayChangeEventListener_0() {
         return this
     }
-    
+    onDisplayChangeEvent_1(l_displayChangeEvent) {
+        throw JR.abstractMethod("onDisplayChangeEvent")
+    }
 }
 
 

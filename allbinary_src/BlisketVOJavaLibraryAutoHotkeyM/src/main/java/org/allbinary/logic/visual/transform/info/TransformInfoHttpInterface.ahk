@@ -7,9 +7,15 @@ class TransformInfoHttpInterface extends JObject {
     jinit_TransformInfoHttpInterface_0() {
         return this
     }
-    
-    
-    
+    getWeblisketSession_0() {
+        throw JR.abstractMethod("getWeblisketSession")
+    }
+    getPageContext_0() {
+        throw JR.abstractMethod("getPageContext")
+    }
+    getPropertiesHashMap_0() {
+        throw JR.abstractMethod("getPropertiesHashMap")
+    }
 }
 
 

@@ -7,7 +7,9 @@ class PoolInterface extends JObject {
     jinit_PoolInterface_0() {
         return this
     }
-    
+    remove_1(l_key) {
+        throw JR.abstractMethod("remove")
+    }
 }
 
 

@@ -39,7 +39,7 @@ class ImageJ2MEScaleUtil extends JObject {
             l_originalHTMLImage := l_image
             l_originalPlayNImage := l_originalHTMLImage.getImage_0()
         }
-        l_scaledImage := Image.createImage_2(l_width, l_height)
+        l_scaledImage := Image.createImageWH_2(l_width, l_height)
         l_htmlImage := l_scaledImage
         l_canvasImage := l_htmlImage.getImage_0()
         l_canvasSurface := l_htmlImage.getCanvasSurface_1(l_canvasImage)

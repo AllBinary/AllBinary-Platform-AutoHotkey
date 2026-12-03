@@ -80,7 +80,7 @@ class ImageModifierUtil extends JObject {
     }
     copy_4(l_imageArray, l_index, l_image, l_image3) {
         try {
-            l_image2 := Image.createImage_2(l_image3.width_0(), l_image3.height_0())
+            l_image2 := Image.createImageWH_2(l_image3.width_0(), l_image3.height_0())
             l_graphics := l_image2.getGraphics_0()
             l_graphics.drawImage_4(l_image, 0, 0, Anchor.f_TOP_LEFT)
             l_imageArray[l_index + 1] := l_image2

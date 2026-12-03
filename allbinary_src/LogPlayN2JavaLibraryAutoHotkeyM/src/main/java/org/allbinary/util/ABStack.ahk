@@ -30,7 +30,7 @@ class ABStack extends Stack {
         return super.removeElement_1(l_obj)
     }
     push_1_Any(a1) {
-        return super.push_1(a1)
+        return JR.superCall(Stack, this, "push_1", "push_1", a1)
     }
     push_1(a1) {
         return this.push_1_E(a1)

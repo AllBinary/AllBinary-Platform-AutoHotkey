@@ -7,7 +7,9 @@ class OSGIServiceVisitorInterface extends JObject {
     jinit_OSGIServiceVisitorInterface_0() {
         return this
     }
-    
+    visit_1(l_osgiServiceInterface) {
+        throw JR.abstractMethod("visit")
+    }
 }
 
 

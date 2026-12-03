@@ -96,7 +96,7 @@ class ABVector extends Vector {
         super.removeRange_2(l_fromIndex, l_toIndex)
     }
     setElementAt_2_Any_int(a1, a2) {
-        return super.setElementAt_2(a1, a2)
+        return JR.superCall(Vector, this, "setElementAt_2", "setElementAt_2", a1, a2)
     }
     setElementAt_2(a1, a2) {
         if (JR.isInt(a2))
@@ -106,13 +106,13 @@ class ABVector extends Vector {
         return this.setElementAt_2_E_int(a1, a2)
     }
     addElement_1_Any(a1) {
-        return super.addElement_1(a1)
+        return JR.superCall(Vector, this, "addElement_1", "addElement_1", a1)
     }
     addElement_1(a1) {
         return this.addElement_1_E(a1)
     }
     insertElementAt_2_Any_int(a1, a2) {
-        return super.insertElementAt_2(a1, a2)
+        return JR.superCall(Vector, this, "insertElementAt_2", "insertElementAt_2", a1, a2)
     }
     insertElementAt_2(a1, a2) {
         if (JR.isInt(a2))

@@ -6,7 +6,9 @@ class DriverCompositeInterface extends JObject {
     jinit_DriverCompositeInterface_0() {
         return this
     }
-    
+    getDriver_0() {
+        throw JR.abstractMethod("getDriver")
+    }
 }
 
 

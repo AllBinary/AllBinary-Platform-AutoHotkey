@@ -82,7 +82,7 @@ class SWTJOGLProcessor_SWTJOGLProcessor_Anon_glHolder_1 extends GLHolder {
         run_1_Any(l_renderer) {
         }
     run_1_AllBinaryRendererBase2(a1) {
-        return super.run_1_AllBinaryRendererBase2(a1)
+        return JR.superCall(GLHolder, this, "run_1_AllBinaryRendererBase2", "run_1", a1)
     }
     run_1(a1) {
         if (JR.isA(a1, "AllBinaryRendererBase2"))

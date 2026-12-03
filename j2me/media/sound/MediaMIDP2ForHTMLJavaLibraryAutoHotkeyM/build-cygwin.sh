@@ -11,6 +11,11 @@
 # method called on this, super or a class must be defined by that class chain, every other method call by some class,
 # with the argument count of a definition; every field (f_name) must be declared; JR.todo (Java the converter did not
 # convert) fails.
+# Tier 3: between the load check and the strict check every project class's static initializer runs (jrun.ahk, the same
+# files, the driver before the #Includes since a class is initialized when it is first referenced): an exception one
+# leaves is reported ("AutoHotkey static initializer X left exception ...", every one printed to the log) and reset, and
+# the check goes on (as Java without a device); the run ends with "AutoHotkey static initializers run: N (K left an
+# exception)" and the check fails when that line is missing.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -33,8 +38,12 @@ if [ ! -d "$source_dir" ]; then
 fi
 
 rm -rf "$output_dir" "$object_dir"
-mkdir -p "$output_dir/src" "$object_dir"
+mkdir -p "$output_dir/src" "$output_dir/modules/$artifact" "$object_dir"
 cp -R "$source_dir/." "$output_dir/src/"
+# The sources again under modules/<artifactId>: all dependency jars are unpacked into one folder, so a class two modules
+# have (a platform variant such as the TsUtil of J2MEOnly and the smaller one of TempBase, or a No*/Null*/None* stub) is
+# only told apart there (Tier 3, as Harbour and the Goose route languages)
+cp -R "$source_dir/." "$output_dir/modules/$artifact/"
 
 echo "AutoHotkey sources: $(find "$source_dir" -name '*.ahk' | wc -l)"
 
@@ -45,6 +54,56 @@ mkdir -p "$short_tree/r" "$short_tree/d" "$short_tree/p"
 cp -R "$runtime_dir/." "$short_tree/r/"
 if [ -d "$dependency_dir/src" ]; then
     cp -R "$dependency_dir/src/." "$short_tree/d/"
+fi
+# A file more dependency modules have: the one of a module that is not a No*/Null*/None* stub, else the one with more
+# methods (a superset satisfies code written against the smaller one), as for Harbour, Goose and Ring
+if [ -d "$dependency_dir/modules" ]; then
+    perl -e '
+        use strict;
+        my ($modules, $target) = @ARGV;
+        my %candidates;
+        opendir(my $dir, $modules) or exit 0;
+        my @names = sort grep { !/^\./ && -d "$modules/$_" } readdir($dir);
+        closedir($dir);
+        for my $module (@names) {
+            my @stack = ("");
+            while (@stack) {
+                my $relative = shift @stack;
+                my $path = $relative eq "" ? "$modules/$module" : "$modules/$module/$relative";
+                if (-d $path) {
+                    opendir(my $sub, $path) or next;
+                    push @stack, map { $relative eq "" ? $_ : "$relative/$_" } grep { !/^\./ } readdir($sub);
+                    closedir($sub);
+                } elsif ($relative =~ /\.ahk$/) {
+                    push @{$candidates{$relative}}, $module;
+                }
+            }
+        }
+        sub stub { return $_[0] =~ /^(No|Null|None)[A-Z]/ ? 1 : 0; }
+        sub members {
+            my ($file) = @_;
+            open(my $in, "<", $file) or return 0;
+            my $count = 0;
+            while (my $line = <$in>) { $count++ if $line =~ /^\s+(static\s+)?[A-Za-z_]\w*\([^)]*\)\s*\{\s*$/; }
+            close($in);
+            return $count;
+        }
+        for my $relative (sort keys %candidates) {
+            my @list = @{$candidates{$relative}};
+            next if @list < 2;
+            my $best = $list[0];
+            for my $module (@list[1..$#list]) {
+                my ($a, $b) = (stub($best), stub($module));
+                if ($a != $b) {
+                    $best = $module if $a;
+                } elsif (members("$modules/$module/$relative") > members("$modules/$best/$relative")) {
+                    $best = $module;
+                }
+            }
+            print "AutoHotkey duplicate file $relative: using $best (of @list)\n";
+            system("cp", "$modules/$best/$relative", "$target/$relative");
+        }
+    ' "$dependency_dir/modules" "$short_tree/d"
 fi
 cp -R "$source_dir/." "$short_tree/p/"
 
@@ -256,7 +315,12 @@ public class AutoHotkeyCheck {
     }
 
     static String run(String compiler, File main) throws Exception {
-        ProcessBuilder builder = new ProcessBuilder(compiler, "/ErrorStdOut=UTF-8", "/Validate", main.getPath());
+        return run(Arrays.asList(compiler, "/ErrorStdOut=UTF-8", "/Validate", main.getPath()), 300);
+    }
+
+    /** The output of the command, or null when it did not end within the seconds (it is stopped) */
+    static String run(List<String> command, int seconds) throws Exception {
+        ProcessBuilder builder = new ProcessBuilder(command);
         builder.redirectErrorStream(true);
 
         Process process = builder.start();
@@ -264,9 +328,51 @@ public class AutoHotkeyCheck {
         ByteArrayOutputStream output = new ByteArrayOutputStream();
         Thread reader = new Thread(() -> { try { process.getInputStream().transferTo(output); } catch (IOException e) { } });
         reader.start();
-        if (!process.waitFor(300, TimeUnit.SECONDS)) { process.destroyForcibly(); throw new IOException("AutoHotkey /Validate timed out"); }
+        if (!process.waitFor(seconds, TimeUnit.SECONDS)) {
+            process.descendants().forEach(ProcessHandle::destroyForcibly);
+            process.destroyForcibly();
+            if (command.contains("/Validate")) throw new IOException("AutoHotkey /Validate timed out");
+            return null;
+        }
         reader.join();
         return output.toString(StandardCharsets.UTF_8).replace("\r", "");
+    }
+
+    /** The run script: the driver first (a class is initialized when it is first referenced, or when the flow of the
+     * auto-execute section reaches its definition, so the driver runs before the #Includes), then the same files as the
+     * load check. Each project class in file order is referenced inside try (its static variables and static __New run,
+     * the Java static initialization); an exception one leaves is reported and reset and the run goes on. */
+    static String runScript(List<File> includes, List<String> projectClasses) {
+        StringBuilder script = new StringBuilder("#Requires AutoHotkey v2.0\n#Warn All, Off\n#NoTrayIcon\n");
+        script.append("OnError(JCheckOnError)\nJCheckRun()\nExitApp(0)\n\n");
+        script.append("JCheckOnError(jcError, jcMode) {\n");
+        script.append("    FileAppend(\"AHKCHECK ERROR uncaught \" . JCheckText(jcError) . \"`n\", \"*\")\n");
+        script.append("    ExitApp(3)\n}\n");
+        script.append("JCheckText(jcError) {\n");
+        script.append("    try {\n");
+        script.append("        jcThrowable := JR.caught(jcError)\n");
+        script.append("        jcMessage := jcThrowable.getMessage_0()\n");
+        script.append("        jcText := jcThrowable.__Class . ((jcMessage == JNull) ? \"\" : \": \" . JR.str(jcMessage))\n");
+        script.append("    } catch Any {\n");
+        script.append("        jcText := Type(jcError)\n");
+        script.append("    }\n");
+        script.append("    if (jcError is Error)\n");
+        script.append("        jcText .= \" (\" . jcError.What . \" \" . jcError.File . \" (\" . jcError.Line . \"))\"\n");
+        script.append("    return StrReplace(StrReplace(jcText, \"`r\", \" \"), \"`n\", \" \")\n}\n");
+        script.append("JCheckInit(jcName) {\n");
+        script.append("    try {\n");
+        script.append("        jcReference := %jcName%\n");
+        script.append("        return 0\n");
+        script.append("    } catch Any as jcError {\n");
+        script.append("        FileAppend(\"AutoHotkey static initializer \" . jcName . \" left exception (reported and reset, the check goes on): \" . JCheckText(jcError) . \"`n\", \"*\")\n");
+        script.append("        return 1\n");
+        script.append("    }\n}\n");
+        script.append("JCheckRun() {\n    JR.setup()\n    jcLeft := 0\n");
+        for (String name : projectClasses) script.append("    jcLeft += JCheckInit(\"").append(name).append("\")\n");
+        script.append("    FileAppend(\"AutoHotkey static initializers run: ").append(projectClasses.size()).append(" (\" . jcLeft . \" left an exception)`n\", \"*\")\n");
+        script.append("    FileAppend(\"AHKCHECK DONE`n\", \"*\")\n}\n\n");
+        for (File f : includes) script.append("#Include ").append(f.getPath()).append('\n');
+        return script.toString();
     }
 
     public static void main(String[] args) throws Exception {
@@ -333,6 +439,34 @@ public class AutoHotkeyCheck {
             for (String[] issue : issues) check.errors.add("AHKCHECK ERROR " + issue[0] + " (" + issue[1] + "): " + issue[2]);
             break;
         }
+        // Tier 3: run every project class's static initializer (the loaded script, without /Validate). Every report
+        // reaches the log (an exception one leaves is reported, not a failure, like Java without a device); the count
+        // line must be there.
+        if (check.errors.isEmpty()) {
+            List<String> projectClasses = new ArrayList<>();
+            for (File f : projectFiles) {
+                Matcher matcher = CLASS.matcher(read(f));
+                while (matcher.find()) projectClasses.add(matcher.group(1));
+            }
+            List<File> includes = new ArrayList<>(runtimeFiles); includes.addAll(dependencyFiles); includes.addAll(projectFiles);
+            File runMain = new File(work, "jrun.ahk");
+            Files.write(runMain.toPath(), runScript(includes, projectClasses).getBytes(StandardCharsets.UTF_8));
+            String runOutput = run(Arrays.asList(compiler, "/ErrorStdOut=UTF-8", runMain.getPath()), 900);
+            if (runOutput == null) {
+                check.errors.add("AHKCHECK ERROR the static initializer run did not end in 900 s");
+            } else {
+                boolean done = false, counted = false;
+                for (String line : runOutput.split("\n")) {
+                    if (line.startsWith("AHKCHECK DONE")) { done = true; continue; }
+                    if (line.startsWith("AutoHotkey static initializers run: ")) { counted = true; System.out.println(line); continue; }
+                    if (line.startsWith("AutoHotkey static initializer ")) { System.out.println(line); continue; }
+                    if (line.startsWith("AHKCHECK ERROR")) { check.errors.add(line); continue; }
+                    if (ISSUE.matcher(line).find()) check.errors.add("AHKCHECK ERROR run: " + line);
+                }
+                if (!done && check.errors.isEmpty()) check.errors.add("AHKCHECK ERROR the static initializer run did not finish: " + runOutput.trim());
+                if (done && !counted) check.errors.add("AHKCHECK ERROR the run printed no AutoHotkey static initializers run: line");
+            }
+        }
         if (check.errors.isEmpty()) {
             List<File> all = new ArrayList<>(projectFiles); all.addAll(runtimeFiles); all.addAll(dependencyFiles);
             for (File f : all) check.model(f, read(f));
@@ -362,7 +496,8 @@ if [ "$dependency_problems" != "0" ]; then
     echo "$output" | grep '^AHKCHECK DEPENDENCY' | head -5 | strip
 fi
 problems="$(echo "$output" | grep '^AHKCHECK ERROR')"
-if [ -z "$problems" ] && [ "$status" = "0" ] && echo "$output" | grep -q '^AutoHotkey check: '; then
+if [ -z "$problems" ] && [ "$status" = "0" ] && echo "$output" | grep -q '^AutoHotkey check: ' \
+    && echo "$output" | grep -q '^AutoHotkey static initializers run: '; then
     echo "AutoHotkey loaded: $artifact"
     exit 0
 fi

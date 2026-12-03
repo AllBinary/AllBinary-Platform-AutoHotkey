@@ -7,7 +7,9 @@ class MotionRectanglesResultsListener extends JObject {
     jinit_MotionRectanglesResultsListener_0() {
         return this
     }
-    
+    onMotionRectanglesImageComparisonResultsEvent_1(l_motionRectanglesImageComparisonResultsEvent) {
+        throw JR.abstractMethod("onMotionRectanglesImageComparisonResultsEvent")
+    }
 }
 
 

@@ -7,9 +7,15 @@ class EmailInterface extends JObject {
     jinit_EmailInterface_0() {
         return this
     }
-    
-    
-    
+    getDebugInfo_0() {
+        throw JR.abstractMethod("getDebugInfo")
+    }
+    getMimeMessage_0() {
+        throw JR.abstractMethod("getMimeMessage")
+    }
+    log_0() {
+        throw JR.abstractMethod("log")
+    }
 }
 
 

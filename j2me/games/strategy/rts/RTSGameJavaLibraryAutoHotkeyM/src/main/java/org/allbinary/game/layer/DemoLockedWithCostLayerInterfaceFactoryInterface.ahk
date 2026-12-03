@@ -7,7 +7,9 @@ class DemoLockedWithCostLayerInterfaceFactoryInterface extends JObject {
     jinit_DemoLockedWithCostLayerInterfaceFactoryInterface_0() {
         return this
     }
-    
+    isDemoLocked_0() {
+        throw JR.abstractMethod("isDemoLocked")
+    }
 }
 
 

@@ -89,7 +89,7 @@ class NullGameCanvas extends AllBinaryGameCanvas {
         return NullGameCanvas.f_TYPE
     }
     draw_1_GL(a1) {
-        return super.draw_1_GL(a1)
+        return JR.superCall(AllBinaryGameCanvas, this, "draw_1_GL", "draw_1", a1)
     }
     draw_1(a1) {
         if (JR.isA(a1, "Graphics"))

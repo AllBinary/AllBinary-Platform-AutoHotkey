@@ -6,8 +6,12 @@ class GenericModuleConfigurationInterface extends JObject {
     jinit_GenericModuleConfigurationInterface_0() {
         return this
     }
-    
-    
+    getSelectedGenericProfile_0() {
+        throw JR.abstractMethod("getSelectedGenericProfile")
+    }
+    setSelectedGenericProfile_1(l_selectedGenericProfile) {
+        throw JR.abstractMethod("setSelectedGenericProfile")
+    }
 }
 
 

@@ -7,7 +7,9 @@ class ImageComparisonSearchResultsListener extends JObject {
     jinit_ImageComparisonSearchResultsListener_0() {
         return this
     }
-    
+    onImageComparisonResultsEvent_1(l_imageComparisonSearchResultsEvent) {
+        throw JR.abstractMethod("onImageComparisonResultsEvent")
+    }
 }
 
 

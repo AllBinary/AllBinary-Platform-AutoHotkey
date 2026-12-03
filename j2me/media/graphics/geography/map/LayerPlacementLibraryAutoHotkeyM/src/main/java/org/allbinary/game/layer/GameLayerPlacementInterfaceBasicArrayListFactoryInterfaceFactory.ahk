@@ -6,8 +6,12 @@ class GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory extends J
     jinit_GameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory_0() {
         return this
     }
-    
-    
+    getInstance_1(l_level) {
+        throw JR.abstractMethod("getInstance")
+    }
+    size_0() {
+        throw JR.abstractMethod("size")
+    }
 }
 
 

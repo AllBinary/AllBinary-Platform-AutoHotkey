@@ -7,7 +7,9 @@ class UpKeyEventListenerInterface extends JObject {
     jinit_UpKeyEventListenerInterface_0() {
         return this
     }
-    
+    onUpKeyEvent_1(l_keyAsInteger) {
+        throw JR.abstractMethod("onUpKeyEvent")
+    }
 }
 
 

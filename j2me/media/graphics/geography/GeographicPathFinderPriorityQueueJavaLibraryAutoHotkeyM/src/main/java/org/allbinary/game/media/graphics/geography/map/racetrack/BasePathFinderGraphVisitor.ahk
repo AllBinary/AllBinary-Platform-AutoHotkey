@@ -37,7 +37,7 @@ class BasePathFinderGraphVisitor extends PathFinderGraphVisitorBase {
         return StringUtil.getInstance_0().f_EMPTY_STRING
     }
     visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList(a1, a2, a3) {
-        return super.visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList(a1, a2, a3)
+        return JR.superCall(PathFinderGraphVisitorBase, this, "visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList", "visit_3", a1, a2, a3)
     }
     visit_3(a1, a2, a3) {
         if (JR.isA(a1, "SimpleWeightedGraph") && JR.isA(a2, "BasicArrayList") && JR.isA(a3, "BasicArrayList"))
@@ -47,7 +47,7 @@ class BasePathFinderGraphVisitor extends PathFinderGraphVisitorBase {
         return this.visit_3_SimpleWeightedGraph_BasicArrayList_BasicArrayList(a1, a2, a3)
     }
     isValid_1_GraphPath(a1) {
-        return super.isValid_1_GraphPath(a1)
+        return JR.superCall(PathFinderGraphVisitorBase, this, "isValid_1_GraphPath", "isValid_1", a1)
     }
     isValid_1(a1) {
         if (JR.isA(a1, "GraphPath"))
@@ -55,7 +55,7 @@ class BasePathFinderGraphVisitor extends PathFinderGraphVisitorBase {
         return this.isValid_1_Any(a1)
     }
     getInvalidReason_1_GraphPath(a1) {
-        return super.getInvalidReason_1_GraphPath(a1)
+        return JR.superCall(PathFinderGraphVisitorBase, this, "getInvalidReason_1_GraphPath", "getInvalidReason_1", a1)
     }
     getInvalidReason_1(a1) {
         if (JR.isA(a1, "GraphPath"))

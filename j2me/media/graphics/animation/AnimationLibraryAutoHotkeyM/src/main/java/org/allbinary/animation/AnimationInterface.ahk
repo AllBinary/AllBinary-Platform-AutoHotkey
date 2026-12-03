@@ -7,8 +7,12 @@ class AnimationInterface extends JObject {
     jinit_AnimationInterface_0() {
         return this
     }
-    
-    
+    nextFrame_0() {
+        throw JR.abstractMethod("nextFrame")
+    }
+    paintThreedXYZ_4(l_graphics, l_x, l_y, l_z) {
+        throw JR.abstractMethod("paintThreedXYZ")
+    }
 }
 
 

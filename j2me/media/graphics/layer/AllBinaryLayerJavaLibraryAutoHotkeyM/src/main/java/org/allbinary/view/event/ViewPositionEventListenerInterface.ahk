@@ -7,7 +7,9 @@ class ViewPositionEventListenerInterface extends JObject {
     jinit_ViewPositionEventListenerInterface_0() {
         return this
     }
-    
+    onChangeEvent_1(l_layerManagerEvent) {
+        throw JR.abstractMethod("onChangeEvent")
+    }
 }
 
 

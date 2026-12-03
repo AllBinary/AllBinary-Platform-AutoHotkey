@@ -7,7 +7,9 @@ class KeyInputViewCompositeInterface extends JObject {
     jinit_KeyInputViewCompositeInterface_0() {
         return this
     }
-    
+    setKeyInputView_1(l_keyInputView) {
+        throw JR.abstractMethod("setKeyInputView")
+    }
 }
 
 

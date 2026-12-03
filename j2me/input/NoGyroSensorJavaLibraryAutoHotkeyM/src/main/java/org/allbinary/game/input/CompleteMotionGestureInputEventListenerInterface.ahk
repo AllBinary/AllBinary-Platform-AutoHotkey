@@ -7,7 +7,9 @@ class CompleteMotionGestureInputEventListenerInterface extends JObject {
     jinit_CompleteMotionGestureInputEventListenerInterface_0() {
         return this
     }
-    
+    onCompleteMotionGestureInputEvent_1(l_completeMotionGestureInputEvent) {
+        throw JR.abstractMethod("onCompleteMotionGestureInputEvent")
+    }
 }
 
 
